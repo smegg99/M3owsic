@@ -1,0 +1,9 @@
+{"id": "jHaK0qbCFA8", "title": "Mizu!", "channel": "Alohaii - Topic", "album": "Mizu!", "track": "Mizu!",
+ "artists": ["Alohaii"], "release_date": "20200715", "upload_date": "20210119", "duration": 219,
+ "live_status": "not_live", "tags": ["Alohaii"], "formats": [
+  {"format_id": "sb0", "acodec": "none", "vcodec": "none", "abr": 0},
+  {"format_id": "234", "acodec": null, "vcodec": "none", "abr": null},
+  {"format_id": "140", "acodec": "mp4a.40.2", "vcodec": "none", "abr": 129.592},
+  {"format_id": "251", "acodec": "opus", "vcodec": "none", "abr": 140.065},
+  {"format_id": "18", "acodec": "mp4a.40.2", "vcodec": "avc1.42001E", "abr": 96}
+]}
