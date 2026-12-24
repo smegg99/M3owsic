@@ -1,0 +1,9 @@
+[Unit]
+Description=M3owsic playlist sync timer
+
+[Timer]
+OnStartupSec=2min
+OnUnitInactiveSec={{.Every}}
+
+[Install]
+WantedBy=timers.target

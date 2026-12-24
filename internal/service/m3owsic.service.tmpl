@@ -1,0 +1,9 @@
+[Unit]
+Description=M3owsic playlist sync
+
+[Service]
+Type=oneshot
+ExecStart={{range .Command}}{{.}} {{end}}
+{{range .Environment}}Environment={{.}}
+{{end}}Nice=10
+IOSchedulingClass=idle
