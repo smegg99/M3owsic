@@ -1,0 +1,80 @@
+editShort:
+  description: 'Description of m3owsic edit.'
+  value: 'Fix the artist, title or genres of a song'
+artistFlag:
+  description: 'Help for --artist.'
+  value: 'new artist'
+titleFlag:
+  description: 'Help for --title.'
+  value: 'new title'
+genreFlag:
+  description: 'Help for --genre.'
+  value: 'main genre, or empty for none'
+secondaryFlag:
+  description: 'Help for --secondary.'
+  value: 'other genres, separated by commas'
+saved:
+  description: 'After a song was edited.'
+  value: 'Saved {song}'
+  placeholders:
+    song: {type: string}
+restoreShort:
+  description: 'Description of m3owsic restore.'
+  value: 'Bring back a song from the trash, or one you deleted'
+restored:
+  description: 'After a song was restored.'
+  value: 'Back in the library: {song}'
+  placeholders:
+    song: {type: string}
+none:
+  description: 'Error when no song matches.'
+  value: 'no song matches "{query}"'
+  placeholders:
+    query: {type: string}
+several:
+  description: 'Error when several songs match.'
+  value: 'several songs match "{query}", use a number:'
+  placeholders:
+    query: {type: string}
+notRestorable:
+  description: 'Error for a song that is still there.'
+  value: 'this song is not in the trash and was not deleted'
+noFile:
+  description: 'Error for a song whose file is gone.'
+  value: 'this song has no file in the library, bring it back with m3owsic restore'
+upgradeShort:
+  description: 'Description of m3owsic upgrade.'
+  value: 'Replace songs with Premium quality versions'
+upgradeYesFlag:
+  description: 'Help for --yes of upgrade.'
+  value: 'start without asking'
+askUpgrade:
+  description: 'Question before an upgrade.'
+  value: 'Check {count} songs for better quality? This takes about {minutes} minutes'
+  placeholders:
+    count: {type: string}
+    minutes: {type: string}
+upgradeNeedsLogin:
+  description: 'Error when no login is configured.'
+  value: 'better quality needs YouTube Premium: run m3owsic login'
+editLong:
+  description: 'Longer help of m3owsic edit.'
+  value: 'A song is its number or some words of its artist and title. A genre can be mistyped, the closest one from your list is taken. Values set here are never changed automatically.'
+newGenreFlag:
+  description: 'Help for --new-genre.'
+  value: 'allow a genre that is not in your list'
+genreMeant:
+  description: 'Line when a typed genre was replaced by a known one.'
+  value: 'Using the genre {genre} for "{typed}"'
+  placeholders:
+    genre: {type: string}
+    typed: {type: string}
+unknownGenre:
+  description: 'Error for a genre that is not in the list.'
+  value: '"{typed}" is not in your list. Closest: {genres}. Use --new-genre to add it.'
+  placeholders:
+    genres: {type: string}
+    typed: {type: string}
+kindFlag:
+  description: 'Help for --kind.'
+  value: 'what the recording is: song, mix, album, sound or talk'

@@ -1,0 +1,39 @@
+short:
+  description: 'Description of m3owsic dupes.'
+  value: 'Pokaż pominięte duplikaty i utwory, które mogą być takie same'
+resolveShort:
+  description: 'Description of m3owsic dupes resolve.'
+  value: 'Zdecyduj, czy dwa utwory to to samo nagranie'
+resolveLong:
+  description: 'Longer help of dupes resolve.'
+  value: 'Przyjmuje dwa numery z polecenia m3owsic dupes. Z opcją --different pominięty duplikat staje się osobnym utworem.'
+sameFlag:
+  description: 'Help for --same.'
+  value: 'to samo nagranie: zachowaj jeden plik'
+differentFlag:
+  description: 'Help for --different.'
+  value: 'różne utwory: zachowaj oba'
+uncertain:
+  description: 'Heading of pairs to decide.'
+  value: 'Może to samo'
+skipped:
+  description: 'Heading of skipped duplicates.'
+  value: 'Pominięte duplikaty'
+none:
+  description: 'When there are no duplicates.'
+  value: 'Brak duplikatów'
+askSame:
+  description: 'Question for two songs.'
+  value: 'Czy "{a}" i "{b}" to to samo nagranie?'
+  placeholders:
+    a: {type: string}
+    b: {type: string}
+merged:
+  description: 'After two songs were merged.'
+  value: 'Zachowano jeden plik'
+separated:
+  description: 'After two songs were marked as different.'
+  value: 'Zachowano oba utwory'
+noPair:
+  description: 'Error when two songs are not a pair.'
+  value: 'tych dwóch utworów nie ma na liście m3owsic dupes'

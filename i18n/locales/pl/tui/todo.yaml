@@ -1,0 +1,39 @@
+genre:
+  description: 'Task, a song needs a genre.'
+  value: 'sprawdź gatunek'
+pair:
+  description: 'Task, two songs may be the same.'
+  value: 'ten sam utwór?'
+missing:
+  description: 'A song that cannot be downloaded.'
+  value: 'brak na YouTube'
+problem:
+  description: 'A problem of the last sync.'
+  value: 'problem'
+start:
+  description: 'Task before the first genres.'
+  value: 'zacznij tutaj'
+startTitle:
+  description: 'Task before the first genres.'
+  value: 'Posortuj utwory według gatunku'
+startText:
+  description: 'Explains the first task.'
+  value: 'Claude czyta tytuły i wykonawców, a potem proponuje listę gatunków. Możesz ją zmienić przed zapisaniem.'
+genreText:
+  description: 'Explains a task.'
+  value: 'Claude nie był pewien tego utworu. Naciśnij enter i wybierz gatunek, najbliższe są na górze. Albo naciśnij c, żeby zapytać lepszy model o wszystkie takie utwory.'
+pairText:
+  description: 'Explains a task.'
+  value: 'Te dwa utwory brzmią prawie tak samo. Jeśli to jedno nagranie, zostanie lepszy plik.'
+missingText:
+  description: 'Explains a song that cannot be downloaded.'
+  value: 'YouTube nie udostępnia już tego filmu. M3owsic próbuje ponownie co jakiś czas, nie musisz nic robić.'
+login:
+  description: 'Task, the login of YouTube does not work.'
+  value: 'zaloguj się'
+loginText:
+  description: 'Explains the task.'
+  value: 'Naciśnij enter i wybierz przeglądarkę, w której używasz YouTube Music z Premium. M3owsic użyje tego logowania przy każdej synchronizacji. Niczego nie trzeba eksportować.'
+loginTitle:
+  description: 'Task, the login of YouTube does not work.'
+  value: 'YouTube Premium wymaga logowania. Nic nie pobrano w gorszej jakości'

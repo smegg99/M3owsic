@@ -1,0 +1,72 @@
+short:
+  description: 'Description of m3owsic sync.'
+  value: 'Pobierz nowe utwory i zaktualizuj playlisty'
+long:
+  description: 'Longer help of m3owsic sync.'
+  value: 'Czyta śledzone playlisty, pobiera utwory, których jeszcze nie ma w bibliotece, przenosi usunięte utwory do kosza i aktualizuje pliki playlist.'
+acceptRemovalsFlag:
+  description: 'Help for --accept-removals.'
+  value: 'pozwól, aby z playlisty zniknęła ponad połowa utworów'
+acceptMissingFlag:
+  description: 'Help for --accept-missing.'
+  value: 'uznaj wszystkie brakujące pliki za niechciane utwory'
+reading:
+  description: 'Step while playlists are read.'
+  value: 'Czytanie playlist'
+downloading:
+  description: 'Step while songs are downloaded.'
+  value: 'Pobieranie utworów'
+added:
+  description: 'Count of downloaded songs.'
+  value: 'Nowe utwory: {count}'
+  placeholders:
+    count: {type: string}
+duplicates:
+  description: 'Count of skipped duplicates.'
+  value: 'Pominięte duplikaty: {count}'
+  placeholders:
+    count: {type: string}
+trashed:
+  description: 'Count of songs moved to the trash.'
+  value: 'Przeniesione do kosza: {count}'
+  placeholders:
+    count: {type: string}
+restored:
+  description: 'Count of songs taken back from the trash.'
+  value: 'Przywrócone z kosza: {count}'
+  placeholders:
+    count: {type: string}
+unwanted:
+  description: 'Count of songs whose files the user deleted.'
+  value: 'Usunięte przez ciebie, nie zostaną pobrane ponownie: {count}'
+  placeholders:
+    count: {type: string}
+nothing:
+  description: 'When nothing changed.'
+  value: 'Wszystko jest aktualne'
+incomplete:
+  description: 'Error after a sync that could not finish.'
+  value: 'synchronizacja nie została ukończona, szczegóły powyżej'
+busy:
+  description: 'Error when another m3owsic is changing the library.'
+  value: 'inny m3owsic pracuje teraz na bibliotece, spróbuj później'
+libraryMissing:
+  description: 'Error when many files are gone.'
+  value: 'brakuje folderu biblioteki lub wielu plików. Czy dysk jest podłączony? Zobacz m3owsic sync'
+backgroundFlag:
+  description: 'Help for --background.'
+  value: 'używane przez timer: pokazuj powiadomienia i pomiń, gdy pracuje inny m3owsic'
+upgraded:
+  description: 'Count of songs in better quality.'
+  value: 'Zastąpione lepszą jakością: {count}'
+  placeholders:
+    count: {type: string}
+saving:
+  description: 'Label of the counted step that writes tags into songs.'
+  value: 'Zapisywanie utworów'
+measuring:
+  description: 'Label of the counted step that measures the tempo of songs.'
+  value: 'Mierzenie tempa'
+asking:
+  description: 'Label of the counted step that asks Claude about songs.'
+  value: 'Pytanie Claude o utwory'

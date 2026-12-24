@@ -1,0 +1,34 @@
+short:
+  description: 'Description of m3owsic volume.'
+  value: 'Make all songs equally loud'
+long:
+  description: 'Long help of m3owsic volume.'
+  value: 'Sets how loud songs are: off, loud, balanced or quiet. Without a level it shows the current one. Every song is measured once on your computer, and new songs are handled by each sync. Only a number in each file changes, so no sound is converted and off brings the old volume back. Players apply it to Opus files. AAC and MP3 files need a player that supports ReplayGain.'
+now:
+  description: 'The current level.'
+  value: 'Volume: {level}'
+  placeholders:
+    level: {type: string}
+done:
+  description: 'After the volume of songs changed.'
+  value: 'Volume set to {level}, songs changed: {count}'
+  placeholders:
+    level: {type: string}
+    count: {type: string}
+later:
+  description: 'After a level was saved while another sync runs.'
+  value: 'Volume set to {level}. A sync is running, and the next one changes the songs.'
+  placeholders:
+    level: {type: string}
+failed:
+  description: 'Error after some songs could not be measured or changed.'
+  value: 'songs that could not be changed: {count}. The next sync tries again. The first one is {song}'
+  placeholders:
+    count: {type: string}
+    song: {type: string}
+listening:
+  description: 'Label of the counted step that measures how loud songs are.'
+  value: 'Measuring how loud songs are'
+leveling:
+  description: 'Label of the counted step that changes the volume of songs.'
+  value: 'Setting the volume of songs'

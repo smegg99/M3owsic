@@ -1,0 +1,76 @@
+addShort:
+  description: 'Description of m3owsic add.'
+  value: 'Track a YouTube Music playlist'
+nameFlag:
+  description: 'Help for --name of add.'
+  value: 'name on this computer (default: the name on YouTube)'
+added:
+  description: 'After a playlist was added.'
+  value: 'Added {name}, songs: {songs}'
+  placeholders:
+    name: {type: string}
+    songs: {type: string}
+addNext:
+  description: 'What to do after add.'
+  value: 'Download them now: m3owsic sync'
+removeShort:
+  description: 'Description of m3owsic remove.'
+  value: 'Stop tracking a playlist, or delete a saved mix'
+keepFlag:
+  description: 'Help for --keep-songs.'
+  value: 'keep the songs of the playlist'
+trashFlag:
+  description: 'Help for --trash-songs.'
+  value: 'move songs that are in no other playlist to the trash'
+deleteFlag:
+  description: 'Help for --delete-songs.'
+  value: 'delete songs that are in no other playlist for good'
+askTrash:
+  description: 'Question when a playlist is removed.'
+  value: 'Move the songs that are only in {name} to the trash?'
+  placeholders:
+    name: {type: string}
+removed:
+  description: 'After a playlist was removed.'
+  value: 'Stopped tracking {name}, songs moved to the trash: {songs}'
+  placeholders:
+    name: {type: string}
+    songs: {type: string}
+deleted:
+  description: 'After a playlist was removed together with its songs.'
+  value: 'Stopped tracking {name}, songs deleted: {songs}'
+  placeholders:
+    name: {type: string}
+    songs: {type: string}
+exists:
+  description: 'Error when a link or name is already tracked.'
+  value: 'this playlist or name is already tracked'
+unknown:
+  description: 'Error for an unknown playlist name.'
+  value: 'no playlist is called "{name}". Known: {known}'
+  placeholders:
+    known: {type: string}
+    name: {type: string}
+badLink:
+  description: 'Error for a link that is no playlist.'
+  value: 'this is not a YouTube playlist link'
+layout:
+  description: 'Error when the config cannot be edited.'
+  value: 'm3owsic cannot safely edit this config, change it by hand'
+several:
+  description: 'Error when several playlists have one name. Their IDs follow.'
+  value: 'several playlists are called "{name}". Use the ID instead:'
+  placeholders:
+    name: {type: string}
+renameShort:
+  description: 'Description of m3owsic rename.'
+  value: 'Give a playlist or a saved mix your own name'
+renameLong:
+  description: 'Long help of m3owsic rename.'
+  value: 'The name is only for this computer: M3owsic, the playlist file and exports use it. The playlist on YouTube keeps its name, and a sync does not change yours.'
+renamed:
+  description: 'After a playlist or a mix got another name.'
+  value: '{old} is now called {name}'
+  placeholders:
+    name: {type: string}
+    old: {type: string}

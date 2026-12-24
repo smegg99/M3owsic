@@ -1,0 +1,39 @@
+short:
+  description: 'Description of m3owsic dupes.'
+  value: 'Show skipped duplicates and songs that may be the same'
+resolveShort:
+  description: 'Description of m3owsic dupes resolve.'
+  value: 'Decide whether two songs are the same recording'
+resolveLong:
+  description: 'Longer help of dupes resolve.'
+  value: 'Takes the two numbers shown by m3owsic dupes. With --different, a skipped duplicate becomes a song of its own.'
+sameFlag:
+  description: 'Help for --same.'
+  value: 'same recording: keep one file'
+differentFlag:
+  description: 'Help for --different.'
+  value: 'different songs: keep both'
+uncertain:
+  description: 'Heading of pairs to decide.'
+  value: 'Maybe the same'
+skipped:
+  description: 'Heading of skipped duplicates.'
+  value: 'Skipped duplicates'
+none:
+  description: 'When there are no duplicates.'
+  value: 'No duplicates'
+askSame:
+  description: 'Question for two songs.'
+  value: 'Are "{a}" and "{b}" the same recording?'
+  placeholders:
+    a: {type: string}
+    b: {type: string}
+merged:
+  description: 'After two songs were merged.'
+  value: 'Kept one file'
+separated:
+  description: 'After two songs were marked as different.'
+  value: 'Kept both songs'
+noPair:
+  description: 'Error when two songs are not a pair.'
+  value: 'these two songs are not listed by m3owsic dupes'

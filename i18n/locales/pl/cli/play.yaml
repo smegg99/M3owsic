@@ -1,0 +1,59 @@
+short:
+  description: 'Description of m3owsic play.'
+  value: 'Odtwórz playlistę, gatunek lub miks w losowej kolejności'
+long:
+  description: 'Longer help of m3owsic play.'
+  value: 'Otwiera utwory w domyślnym odtwarzaczu muzyki albo w tym z konfiguracji. Jeśli nazwa oznacza kilka rzeczy, poprzedź ją przez playlist:, genre: lub mix:. Z --json wypisuje utwory i niczego nie uruchamia.'
+orderedFlag:
+  description: 'Help for --ordered.'
+  value: 'zachowaj kolejność zamiast losowej'
+playing:
+  description: 'When a player starts.'
+  value: 'Odtwarzanie: {name}, utworów: {count}'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+several:
+  description: 'Error for a name with several meanings.'
+  value: '"{name}" może oznaczać kilka rzeczy, użyj jednej z nazw: {names}'
+  placeholders:
+    name: {type: string}
+    names: {type: string}
+unknown:
+  description: 'Error for an unknown name.'
+  value: 'nic nie nazywa się "{name}". Znane: {known}'
+  placeholders:
+    known: {type: string}
+    name: {type: string}
+noSongs:
+  description: 'Error when there is nothing to play.'
+  value: 'nie ma tu utworów do odtworzenia'
+mixShort:
+  description: 'Description of m3owsic mix.'
+  value: 'Pozwól Claude wybrać utwory na nastrój lub okazję'
+mixLong:
+  description: 'Longer help of m3owsic mix.'
+  value: 'Opisz, czego chcesz posłuchać, na przykład "spokojny wieczór, bez wokalu". Claude wybiera z twojej biblioteki według wykonawcy, tytułu, gatunku, nastroju, energii, tempa, wokalu i tego, na co dany utwór jest dobry, a miks odtwarza się raz, chyba że go zapiszesz. Korzysta to z płatnego API Claude. Zapisany miks usuwa m3owsic remove. Z --json wypisuje utwory i niczego nie uruchamia.'
+countFlag:
+  description: 'Help for --count.'
+  value: 'ile najwyżej utworów'
+saveFlag:
+  description: 'Help for --save.'
+  value: 'zapisz miks pod tą nazwą'
+noPlayFlag:
+  description: 'Help for --no-play.'
+  value: 'nie uruchamiaj odtwarzacza'
+picking:
+  description: 'Step while Claude picks songs.'
+  value: 'Wybieranie utworów'
+saved:
+  description: 'After a mix was saved.'
+  value: 'Zapisano miks {name}'
+  placeholders:
+    name: {type: string}
+mixExists:
+  description: 'Error for a mix name that is taken.'
+  value: 'miks o tej nazwie już istnieje'
+nothingFits:
+  description: 'Error when no song fits a description.'
+  value: 'żaden utwór w bibliotece nie pasuje do tego opisu'

@@ -1,0 +1,133 @@
+genre:
+  description: 'Label of a song detail.'
+  value: 'Gatunek'
+mood:
+  description: 'Label of a song detail.'
+  value: 'Nastrój'
+energy:
+  description: 'Label of a song detail.'
+  value: 'Energia'
+sound:
+  description: 'Label of a song detail, the quality.'
+  value: 'Dźwięk'
+lists:
+  description: 'Label of a song detail, the playlists that hold it.'
+  value: 'Na listach'
+album:
+  description: 'Label of a song detail.'
+  value: 'Album'
+styles:
+  description: 'Label of a song detail, what Claude thinks it is.'
+  value: 'Brzmi jak'
+noGenre:
+  description: 'Shown in place of a genre.'
+  value: 'bez gatunku'
+unsure:
+  description: 'In place of a genre when Claude was not sure.'
+  value: 'niepewne'
+quality:
+  description: 'Codec and bitrate of a song.'
+  value: '{codec} {bitrate} kbps'
+  placeholders:
+    bitrate: {type: string}
+    codec: {type: string}
+premium:
+  description: 'After the quality of a song in Premium quality.'
+  value: 'Premium'
+calm:
+  description: 'Mood of a song.'
+  value: 'spokojny'
+dreamy:
+  description: 'Mood of a song.'
+  value: 'marzycielski'
+happy:
+  description: 'Mood of a song.'
+  value: 'wesoły'
+energetic:
+  description: 'Mood of a song.'
+  value: 'energiczny'
+dark:
+  description: 'Mood of a song.'
+  value: 'mroczny'
+aggressive:
+  description: 'Mood of a song.'
+  value: 'agresywny'
+sad:
+  description: 'Mood of a song.'
+  value: 'smutny'
+epic:
+  description: 'Mood of a song.'
+  value: 'epicki'
+tempo:
+  description: 'Label of the tempo of a song.'
+  value: 'Tempo'
+bpm:
+  description: 'The tempo of a song.'
+  value: '{tempo} BPM'
+  placeholders:
+    tempo: {type: string}
+no_beat:
+  description: 'The tempo of a song without a steady beat.'
+  value: 'bez stałego rytmu'
+vocals:
+  description: 'Label of the vocals of a song.'
+  value: 'Wokal'
+vocals_none:
+  description: 'A song without vocals.'
+  value: 'brak'
+vocals_samples:
+  description: 'A song where a voice only appears in short samples.'
+  value: 'sample'
+vocals_sung:
+  description: 'A song with sung or rapped lyrics.'
+  value: 'śpiew'
+good_for:
+  description: 'Label of the situations that a song suits.'
+  value: 'Dobry na'
+focus:
+  description: 'A situation that a song suits.'
+  value: 'skupienie'
+relax:
+  description: 'A situation that a song suits.'
+  value: 'relaks'
+sleep:
+  description: 'A situation that a song suits.'
+  value: 'sen'
+party:
+  description: 'A situation that a song suits.'
+  value: 'imprezę'
+workout:
+  description: 'A situation that a song suits.'
+  value: 'trening'
+gaming:
+  description: 'A situation that a song suits.'
+  value: 'granie'
+driving:
+  description: 'A situation that a song suits.'
+  value: 'jazdę'
+kind:
+  description: 'Label, what a recording is.'
+  value: 'Rodzaj'
+kindSong:
+  description: 'Kind of a recording.'
+  value: 'utwór'
+kindMix:
+  description: 'Kind of a recording, several songs in a row.'
+  value: 'miks'
+kindAlbum:
+  description: 'Kind of a recording.'
+  value: 'cały album'
+kindSound:
+  description: 'Kind of a recording.'
+  value: 'szum lub odgłosy'
+kindTalk:
+  description: 'Kind of a recording.'
+  value: 'mowa'
+volume:
+  description: 'Label of the change of volume of a song.'
+  value: 'Głośność'
+gain:
+  description: 'How much players change the volume of a song.'
+  value: '{gain} dB'
+  placeholders:
+    gain: {type: string}

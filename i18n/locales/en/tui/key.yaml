@@ -1,0 +1,108 @@
+play:
+  description: 'Key help.'
+  value: 'play'
+shuffle:
+  description: 'Key help, plays in random order.'
+  value: 'shuffle'
+genre:
+  description: 'Key help, sets the genre of songs.'
+  value: 'genre'
+names:
+  description: 'Key help, edits artist and title.'
+  value: 'names'
+mark:
+  description: 'Key help, selects several songs.'
+  value: 'select'
+search:
+  description: 'Key help.'
+  value: 'search'
+sync:
+  description: 'Key help.'
+  value: 'sync'
+help:
+  description: 'Key help.'
+  value: 'keys'
+quit:
+  description: 'Key help.'
+  value: 'quit'
+open:
+  description: 'Key help, shows the songs of a list.'
+  value: 'open'
+mix:
+  description: 'Key help, asks Claude for a mix.'
+  value: 'AI mix'
+add:
+  description: 'Key help.'
+  value: 'add'
+remove:
+  description: 'Key help.'
+  value: 'remove'
+export:
+  description: 'Key help, copies to a USB drive or phone.'
+  value: 'export'
+suggest:
+  description: 'Key help, Claude suggests genres.'
+  value: 'suggest genres'
+recheck:
+  description: 'Key help, check genres with a better model.'
+  value: 'better model'
+rename:
+  description: 'Key help.'
+  value: 'rename'
+merge:
+  description: 'Key help, joins two genres.'
+  value: 'merge'
+save:
+  description: 'Key help.'
+  value: 'save'
+discard:
+  description: 'Key help, throws away unsaved changes.'
+  value: 'discard'
+back:
+  description: 'Key help.'
+  value: 'back'
+cancel:
+  description: 'Key help.'
+  value: 'cancel'
+choose:
+  description: 'Key help.'
+  value: 'choose'
+another:
+  description: 'Key help, marks one more genre.'
+  value: 'add or remove'
+change:
+  description: 'Key help, changes a value.'
+  value: 'change'
+start:
+  description: 'Key help.'
+  value: 'start'
+decide:
+  description: 'Key help, opens the selected task.'
+  value: 'decide'
+restore:
+  description: 'Key help, takes a song out of the trash.'
+  value: 'bring back'
+tabs:
+  description: 'Key help, switches between tabs.'
+  value: 'tabs'
+next:
+  description: 'Key help, goes to the next field.'
+  value: 'next field'
+move:
+  description: 'Key help, moves the selection.'
+  value: 'move'
+login:
+  description: 'Key help, chooses the browser that is signed in to YouTube.'
+  value: 'YouTube login'
+view:
+  description: 'Key help, switches between songs, long recordings and both.'
+  value: 'songs or mixes'
+kind:
+  description: 'Key help, sets what a recording is.'
+  value: 'type'
+all:
+  description: 'Key help, selects every song in the list.'
+  value: 'select all'
+volume:
+  description: 'Key help, chooses how loud songs are.'
+  value: 'volume'

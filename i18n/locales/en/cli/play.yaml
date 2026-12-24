@@ -1,0 +1,59 @@
+short:
+  description: 'Description of m3owsic play.'
+  value: 'Play a playlist, genre or mix, shuffled'
+long:
+  description: 'Longer help of m3owsic play.'
+  value: 'Opens the songs in your default music player, or in the one set in the config. When one name means several things, put playlist:, genre: or mix: before it. With --json it lists the songs and starts nothing.'
+orderedFlag:
+  description: 'Help for --ordered.'
+  value: 'keep the order instead of shuffling'
+playing:
+  description: 'When a player starts.'
+  value: 'Playing {name}, songs: {count}'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+several:
+  description: 'Error for a name with several meanings.'
+  value: '"{name}" can mean several things, use one of: {names}'
+  placeholders:
+    name: {type: string}
+    names: {type: string}
+unknown:
+  description: 'Error for an unknown name.'
+  value: 'nothing is called "{name}". Known: {known}'
+  placeholders:
+    known: {type: string}
+    name: {type: string}
+noSongs:
+  description: 'Error when there is nothing to play.'
+  value: 'there are no songs to play here'
+mixShort:
+  description: 'Description of m3owsic mix.'
+  value: 'Let Claude pick songs for a mood or an occasion'
+mixLong:
+  description: 'Longer help of m3owsic mix.'
+  value: 'Describe what you want to hear, such as "calm evening, no vocals". Claude picks from your library by artist, title, genre, mood, energy, tempo, vocals and what each song is good for, and the mix plays once unless you save it. This uses paid Claude API access. A saved mix is removed with m3owsic remove. With --json it lists the songs and starts nothing.'
+countFlag:
+  description: 'Help for --count.'
+  value: 'how many songs at most'
+saveFlag:
+  description: 'Help for --save.'
+  value: 'keep the mix under this name'
+noPlayFlag:
+  description: 'Help for --no-play.'
+  value: 'do not start a player'
+picking:
+  description: 'Step while Claude picks songs.'
+  value: 'Picking songs'
+saved:
+  description: 'After a mix was saved.'
+  value: 'Saved the mix {name}'
+  placeholders:
+    name: {type: string}
+mixExists:
+  description: 'Error for a mix name that is taken.'
+  value: 'a mix with this name already exists'
+nothingFits:
+  description: 'Error when no song fits a description.'
+  value: 'no song in the library fits this description'

@@ -1,0 +1,90 @@
+searchSongs:
+  description: 'Placeholder of the search field.'
+  value: 'Szukaj po tytule, wykonawcy lub gatunku'
+search:
+  description: 'Placeholder of the search field.'
+  value: 'Szukaj'
+position:
+  description: 'Position in a list.'
+  value: '{at} z {total}'
+  placeholders:
+    at: {type: string}
+    total: {type: string}
+marked:
+  description: 'How many songs are selected.'
+  value: 'Zaznaczono: {count}'
+  placeholders:
+    count: {type: string}
+inside:
+  description: 'Which list the songs are from.'
+  value: '{name}, esc pokazuje wszystkie utwory'
+  placeholders:
+    name: {type: string}
+synced:
+  description: 'Time of the last sync.'
+  value: 'synchronizacja {time}'
+  placeholders:
+    time: {type: string}
+neverSynced:
+  description: 'Before the first sync.'
+  value: 'jeszcze bez synchronizacji'
+loading:
+  description: 'While the library is read.'
+  value: 'Wczytywanie biblioteki'
+tooSmall:
+  description: 'When the terminal window is too small.'
+  value: 'Powiększ to okno, co najmniej {width} x {height}'
+  placeholders:
+    height: {type: string}
+    width: {type: string}
+noSongs:
+  description: 'Empty library.'
+  value: 'Nie ma jeszcze utworów. Dodaj playlistę w Playlistach i naciśnij s, aby zsynchronizować.'
+noMatch:
+  description: 'Empty search result.'
+  value: 'Nic nie znaleziono'
+noLists:
+  description: 'No lists yet.'
+  value: 'Naciśnij a, aby dodać playlistę z YouTube Music.'
+noGenres:
+  description: 'No genres yet.'
+  value: 'Nie ma jeszcze gatunków. Naciśnij n, a Claude zaproponuje listę dla twojej muzyki. Możesz ją zmienić, zanim coś zostanie zapisane.'
+allDone:
+  description: 'Nothing to do.'
+  value: 'Wszystko gotowe. Nic teraz na ciebie nie czeka.'
+unsaved:
+  description: 'Above genres that were changed.'
+  value: 'Jeszcze niezapisane. Enter zapisuje, esc odrzuca.'
+running:
+  description: 'Header, when several tasks run at the same time.'
+  value: 'w toku: {count}'
+  placeholders:
+    count: {type: string}
+quitting:
+  description: 'Bottom line after a person quit while something is written.'
+  value: 'Zakończy, gdy wszystko się zapisze. Naciśnij q, żeby zakończyć teraz.'
+saving:
+  description: 'While changes are written.'
+  value: 'Zapisywanie'
+waiting:
+  description: 'When changes wait for a sync to end.'
+  value: 'Zmiany zapiszą się po synchronizacji'
+helpTitle:
+  description: 'Title of the list of keys.'
+  value: 'Klawisze'
+longHidden:
+  description: 'Below the songs. Long recordings are mixes, albums and noise.'
+  value: 'ukryte długie nagrania: {count}, v je pokazuje'
+  placeholders:
+    count: {type: string}
+longOnly:
+  description: 'Below the list when it shows only long recordings.'
+  value: 'tylko długie nagrania, v pokazuje wszystko'
+longToo:
+  description: 'Below the list when it shows everything.'
+  value: 'razem z długimi nagraniami: {count}, v je ukrywa'
+  placeholders:
+    count: {type: string}
+nothingHere:
+  description: 'The view that the user chose is empty.'
+  value: 'Nic tu nie ma. Naciśnij v, aby zobaczyć inne nagrania.'

@@ -1,0 +1,125 @@
+short:
+  description: 'Description of m3owsic sweep.'
+  value: 'Znajdź gatunki, nastrój, energię i wokal utworów'
+genresFlag:
+  description: 'Help for --genres.'
+  value: 'ile najwyżej gatunków, zamiast tylu, ilu wymaga biblioteka'
+detailFlag:
+  description: 'Help for --detail.'
+  value: 'broad (ogólne), balanced (pośrednie) lub specific (szczegółowe)'
+levelsFlag:
+  description: 'Help for --levels.'
+  value: '2 łączy gatunki w rodziny, 1 nie (domyślnie z konfiguracji)'
+redescribeFlag:
+  description: 'Help for --redescribe.'
+  value: 'zapytaj Claude ponownie o każdy utwór'
+describing:
+  description: 'Step while Claude describes songs.'
+  value: 'Pytanie Claude o utwory'
+grouping:
+  description: 'Step while Claude suggests genres.'
+  value: 'Szukanie gatunków'
+writing:
+  description: 'Step while genres are written into files.'
+  value: 'Zapisywanie gatunków w utworach'
+genres:
+  description: 'Heading above the suggested genres.'
+  value: 'Gatunki'
+unsorted:
+  description: 'Heading above songs that fit no genre.'
+  value: 'Utwory bez gatunku'
+breaksMix:
+  description: 'Warning about a mix.'
+  value: 'Miks "{name}" używa gatunku "{genre}", który nie będzie istniał'
+  placeholders:
+    genre: {type: string}
+    name: {type: string}
+breaksExport:
+  description: 'Warning about an export.'
+  value: 'Eksport "{name}" używa gatunku "{genre}", który nie będzie istniał'
+  placeholders:
+    genre: {type: string}
+    name: {type: string}
+accepted:
+  description: 'After genres were accepted.'
+  value: 'Zapisano gatunki w utworach i plikach playlist'
+noAccess:
+  description: 'Error without access to Claude.'
+  value: 'brak dostępu do Claude. Zaloguj się przez "ant auth login" albo ustaw claude.api_key w konfiguracji'
+noSongs:
+  description: 'Error for a sweep without songs.'
+  value: 'w bibliotece nie ma jeszcze utworów, najpierw uruchom m3owsic sync'
+nothingToReview:
+  description: 'When no song needs a review.'
+  value: 'Żaden utwór nie czeka na twoją decyzję'
+long:
+  description: 'Longer help of m3owsic sweep.'
+  value: 'Claude opisuje każdy utwór, który nie ma jeszcze opisu albo ma opis ze słabszego modelu, a potem proponuje gatunki dla całej biblioteki. Pokazuje propozycję i niczego nie zmienia. To samo polecenie z --yes przyjmuje dokładnie tę propozycję. Korzysta z płatnego dostępu do API Claude, a cena jest podana na początku. Claude nie słyszy utworów, więc wynik jest przybliżony. Aby najpierw zmienić listę, otwórz m3owsic bez polecenia.'
+yesFlag:
+  description: 'Help for --yes of sweep.'
+  value: 'przyjmij propozycję'
+price:
+  description: 'Line before a sweep asks Claude.'
+  value: 'Utwory: {count}, około {price} USD z modelem {model}'
+  placeholders:
+    count: {type: string}
+    model: {type: string}
+    price: {type: string}
+listPrice:
+  description: 'Line before Claude makes another list from songs it already described.'
+  value: 'nowa lista za najwyżej {price} USD z modelem {model}, bo Claude zna już twoje utwory'
+  placeholders:
+    model: {type: string}
+    price: {type: string}
+next:
+  description: 'Hint under a suggestion that was only shown.'
+  value: 'Nic się nie zmieniło. Przyjmij to przez m3owsic sweep --yes z tymi samymi opcjami albo otwórz m3owsic, aby to zmienić.'
+needsReview:
+  description: 'Hint after a sweep.'
+  value: 'Claude nie był pewien przy {count} utworach. Otwórz m3owsic, aby je sprawdzić, albo wypisz je przez m3owsic review'
+  placeholders:
+    count: {type: string}
+reviewShort:
+  description: 'Description of m3owsic review.'
+  value: 'Pokaż utwory z niepewnym gatunkiem'
+reviewLong:
+  description: 'Longer help of m3owsic review.'
+  value: 'Pokazuje utwory i najbliższe im gatunki. Gatunek ustawia m3owsic edit albo m3owsic bez polecenia.'
+reviewTitle:
+  description: 'Heading above songs that wait for a genre.'
+  value: 'Utwory, które potrzebują gatunku'
+reviewNext:
+  description: 'Hint under songs that wait for a genre.'
+  value: 'Nadaj gatunek przez m3owsic edit <numer> --genre <nazwa> albo otwórz m3owsic.'
+recheckShort:
+  description: 'Description of m3owsic recheck.'
+  value: 'Sprawdź gatunki ponownie lepszym modelem Claude'
+recheckLong:
+  description: 'Longer help of m3owsic recheck.'
+  value: 'Pyta lepszy model o utwory, których Claude nie był pewien, albo o wszystkie z opcją --all, i na nowo przypisuje je do twoich gatunków. Lista gatunków się nie zmienia, podobnie jak gatunki wybrane przez ciebie. Utwory opisane już przez ten lub lepszy model nic nie kosztują.'
+modelFlag:
+  description: 'Help for --model of recheck.'
+  value: 'model Claude, na przykład claude-fable-5-2 (z konfiguracji)'
+allFlag:
+  description: 'Help for --all of recheck.'
+  value: 'sprawdź wszystkie utwory, nie tylko niepewne'
+recheckYesFlag:
+  description: 'Help for --yes of recheck.'
+  value: 'nie pytaj przed płatnym zapytaniem'
+askRecheck:
+  description: 'Question before paid questions.'
+  value: 'Zapytać {model} (liczba utworów: {count}) za około {price} USD?'
+  placeholders:
+    count: {type: string}
+    model: {type: string}
+    price: {type: string}
+rechecked:
+  description: 'After a better model checked songs.'
+  value: 'Sprawdzone utwory: {count}, inny gatunek: {moved}, nadal niepewne: {left}'
+  placeholders:
+    count: {type: string}
+    left: {type: string}
+    moved: {type: string}
+noGenres:
+  description: 'Error without a list of genres.'
+  value: 'nie ma jeszcze gatunków, najpierw uruchom m3owsic sweep'

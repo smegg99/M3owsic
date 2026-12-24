@@ -1,0 +1,33 @@
+short:
+  description: 'Description of m3owsic service.'
+  value: 'Synchronizacja w tle'
+long:
+  description: 'Longer help of m3owsic service.'
+  value: 'Timer systemd twojego użytkownika uruchamia m3owsic sync podczas twojej sesji, co sync_every z konfiguracji. Po zmianie sync_every uruchom install ponownie.'
+installShort:
+  description: 'Description of m3owsic service install.'
+  value: 'Uruchom timer lub zastosuj zmienione ustawienia'
+uninstallShort:
+  description: 'Description of m3owsic service uninstall.'
+  value: 'Zatrzymaj i usuń timer'
+installed:
+  description: 'After the timer was installed.'
+  value: 'Playlisty są synchronizowane w tle co {every}'
+  placeholders:
+    every: {type: string}
+uninstalled:
+  description: 'After the timer was removed.'
+  value: 'Usunięto synchronizację w tle'
+temporary:
+  description: 'Error when m3owsic runs from a temporary folder.'
+  value: 'm3owsic jest w folderze tymczasowym, więc timer przestałby działać. Najpierw zainstaluj go przez just install'
+newSongs:
+  description: 'Title of the notification about new songs.'
+  value: 'Nowe utwory: {count}'
+  placeholders:
+    count: {type: string}
+moreSongs:
+  description: 'Last line of the notification about new songs.'
+  value: 'i więcej: {count}'
+  placeholders:
+    count: {type: string}

@@ -1,0 +1,66 @@
+ok:
+  description: State word for a step that finished.
+  value: ok
+failed:
+  description: State word for a step that did not finish.
+  value: błąd
+skipped:
+  description: State word for a step that had nothing to do.
+  value: pominięto
+waiting:
+  description: State word for a step that has not started.
+  value: czeka
+running:
+  description: State word for a step that is running now.
+  value: trwa
+warning:
+  description: State word for a line that reports something suspicious.
+  value: ostrzeżenie
+stale:
+  description: State word for output that no longer matches its source.
+  value: nieaktualne
+short:
+  description: 'Description of m3owsic status.'
+  value: 'Pokaż playlisty, utwory i nierozwiązane problemy'
+playlists:
+  description: 'Heading of the playlist table.'
+  value: 'Playlisty'
+library:
+  description: 'Heading of the library numbers.'
+  value: 'Biblioteka'
+songs:
+  description: 'Row with the number of songs.'
+  value: 'utwory'
+unsorted:
+  description: 'Row with the number of songs without a genre.'
+  value: 'bez gatunku'
+uncertain:
+  description: 'Row with pairs the user has to decide.'
+  value: 'możliwe duplikaty, zobacz m3owsic dupes'
+trashed:
+  description: 'Row with songs in the trash.'
+  value: 'w koszu'
+unwanted:
+  description: 'Row with songs the user deleted.'
+  value: 'usunięte przez ciebie'
+lastSync:
+  description: 'Row with the time of the last sync.'
+  value: 'ostatnia synchronizacja'
+never:
+  description: 'Value when no sync ran yet.'
+  value: 'nigdy'
+genres:
+  description: 'Heading of the genres in status.'
+  value: 'Gatunki'
+mixes:
+  description: 'Heading of the mixes in status.'
+  value: 'Miksy'
+missing:
+  description: 'Row with songs that could not be downloaded.'
+  value: 'nie udało się pobrać, zobacz m3owsic status --missing'
+missingTitle:
+  description: 'Heading of the songs that could not be downloaded.'
+  value: 'Nie udało się pobrać'
+missingFlag:
+  description: 'Help for --missing.'
+  value: 'pokaż utwory, których nie udało się pobrać'

@@ -1,0 +1,39 @@
+genre:
+  description: 'Task, a song needs a genre.'
+  value: 'check the genre'
+pair:
+  description: 'Task, two songs may be the same.'
+  value: 'same song?'
+missing:
+  description: 'A song that cannot be downloaded.'
+  value: 'gone from YouTube'
+problem:
+  description: 'A problem of the last sync.'
+  value: 'problem'
+start:
+  description: 'Task before the first genres.'
+  value: 'start here'
+startTitle:
+  description: 'Task before the first genres.'
+  value: 'Sort your songs by genre'
+startText:
+  description: 'Explains the first task.'
+  value: 'Claude reads the titles and artists and suggests a genre list. You can change it before it is saved.'
+genreText:
+  description: 'Explains a task.'
+  value: 'Claude was not sure about this song. Press enter and pick a genre, the closest ones are on top. Or press c to ask a better model about all such songs.'
+pairText:
+  description: 'Explains a task.'
+  value: 'These two sound almost the same. If it is one recording, the better file stays.'
+missingText:
+  description: 'Explains a song that cannot be downloaded.'
+  value: 'YouTube does not offer this video any more. M3owsic tries again from time to time, you do not have to do anything.'
+login:
+  description: 'Task, the login of YouTube does not work.'
+  value: 'sign in'
+loginText:
+  description: 'Explains the task.'
+  value: 'Press enter and choose the browser in which you use YouTube Music with Premium. M3owsic then uses that login at every sync. Nothing has to be exported.'
+loginTitle:
+  description: 'Task, the login of YouTube does not work.'
+  value: 'YouTube Premium needs your login. Nothing was downloaded in lower quality'

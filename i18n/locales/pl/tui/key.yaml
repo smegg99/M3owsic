@@ -1,0 +1,108 @@
+play:
+  description: 'Key help.'
+  value: 'odtwórz'
+shuffle:
+  description: 'Key help, plays in random order.'
+  value: 'losowo'
+genre:
+  description: 'Key help, sets the genre of songs.'
+  value: 'gatunek'
+names:
+  description: 'Key help, edits artist and title.'
+  value: 'nazwy'
+mark:
+  description: 'Key help, selects several songs.'
+  value: 'zaznacz'
+search:
+  description: 'Key help.'
+  value: 'szukaj'
+sync:
+  description: 'Key help.'
+  value: 'synchronizuj'
+help:
+  description: 'Key help.'
+  value: 'klawisze'
+quit:
+  description: 'Key help.'
+  value: 'zakończ'
+open:
+  description: 'Key help, shows the songs of a list.'
+  value: 'otwórz'
+mix:
+  description: 'Key help, asks Claude for a mix.'
+  value: 'miks AI'
+add:
+  description: 'Key help.'
+  value: 'dodaj'
+remove:
+  description: 'Key help.'
+  value: 'usuń'
+export:
+  description: 'Key help, copies to a USB drive or phone.'
+  value: 'eksport'
+suggest:
+  description: 'Key help, Claude suggests genres.'
+  value: 'zaproponuj gatunki'
+recheck:
+  description: 'Key help, check genres with a better model.'
+  value: 'lepszy model'
+rename:
+  description: 'Key help.'
+  value: 'zmień nazwę'
+merge:
+  description: 'Key help, joins two genres.'
+  value: 'połącz'
+save:
+  description: 'Key help.'
+  value: 'zapisz'
+discard:
+  description: 'Key help, throws away unsaved changes.'
+  value: 'odrzuć'
+back:
+  description: 'Key help.'
+  value: 'wróć'
+cancel:
+  description: 'Key help.'
+  value: 'anuluj'
+choose:
+  description: 'Key help.'
+  value: 'wybierz'
+another:
+  description: 'Key help, marks one more genre.'
+  value: 'dodaj lub usuń'
+change:
+  description: 'Key help, changes a value.'
+  value: 'zmień'
+start:
+  description: 'Key help.'
+  value: 'start'
+decide:
+  description: 'Key help, opens the selected task.'
+  value: 'zdecyduj'
+restore:
+  description: 'Key help, takes a song out of the trash.'
+  value: 'przywróć'
+tabs:
+  description: 'Key help, switches between tabs.'
+  value: 'karty'
+next:
+  description: 'Key help, goes to the next field.'
+  value: 'następne pole'
+move:
+  description: 'Key help, moves the selection.'
+  value: 'przesuń'
+login:
+  description: 'Key help, chooses the browser that is signed in to YouTube.'
+  value: 'logowanie YouTube'
+view:
+  description: 'Key help, switches between songs, long recordings and both.'
+  value: 'utwory lub miksy'
+kind:
+  description: 'Key help, sets what a recording is.'
+  value: 'rodzaj'
+all:
+  description: 'Key help, selects every song in the list.'
+  value: 'zaznacz wszystko'
+volume:
+  description: 'Key help, chooses how loud songs are.'
+  value: 'głośność'

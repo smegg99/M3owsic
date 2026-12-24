@@ -1,0 +1,280 @@
+genreFor:
+  description: 'Title of the genre dialog.'
+  value: 'Genre for {song}'
+  placeholders:
+    song: {type: string}
+genreForMany:
+  description: 'Title of the genre dialog.'
+  value: 'Genre for {count} songs'
+  placeholders:
+    count: {type: string}
+left:
+  description: 'How many songs still need a genre.'
+  value: '{count} left'
+  placeholders:
+    count: {type: string}
+typeGenre:
+  description: 'Placeholder of the genre field.'
+  value: 'Type to find a genre'
+closest:
+  description: 'Next to a genre that is near.'
+  value: 'closest'
+near:
+  description: 'Next to a genre that is near.'
+  value: 'similar'
+main:
+  description: 'Next to the main genre.'
+  value: 'main'
+newGenre:
+  description: 'Entry for a genre that does not exist yet.'
+  value: '+ New genre: {name}'
+  placeholders:
+    name: {type: string}
+noGenre:
+  description: 'Entry to leave a song without a genre.'
+  value: 'No genre'
+willSave:
+  description: 'What Enter saves.'
+  value: 'Enter saves: {genres}'
+  placeholders:
+    genres: {type: string}
+names:
+  description: 'Title of a dialog.'
+  value: 'Fix the names'
+artist:
+  description: 'Field label.'
+  value: 'Artist'
+title:
+  description: 'Field label.'
+  value: 'Title'
+rename:
+  description: 'Title of a dialog.'
+  value: 'New name for {name}'
+  placeholders:
+    name: {type: string}
+merge:
+  description: 'Title of a dialog.'
+  value: 'Merge {genre} into'
+  placeholders:
+    genre: {type: string}
+addGenre:
+  description: 'Title of a dialog.'
+  value: 'New genre'
+mix:
+  description: 'Title of a dialog.'
+  value: 'What do you want to hear?'
+mixHint:
+  description: 'Example in an empty field.'
+  value: 'calm evening, no vocals'
+mixName:
+  description: 'Title of a dialog.'
+  value: 'Name of the mix'
+addPlaylist:
+  description: 'Title of a dialog.'
+  value: 'Link of a YouTube Music playlist'
+addPlaylistHint:
+  description: 'Example in an empty field.'
+  value: 'https://music.youtube.com/playlist?list=...'
+removeList:
+  description: 'Title of a dialog.'
+  value: 'Remove {name}?'
+  placeholders:
+    name: {type: string}
+removeListText:
+  description: 'Text above the choices when a list is removed.'
+  value: 'Songs that are in no other list: {count} ({size} MB). All others stay in any case.'
+  placeholders:
+    count: {type: string}
+    size: {type: string}
+keepSongs:
+  description: 'Choice when a list is removed.'
+  value: 'Keep its songs'
+trashSongs:
+  description: 'Choice when a list is removed.'
+  value: 'Move its songs to the trash'
+deleteSongs:
+  description: 'Choice when a list is removed.'
+  value: 'Delete its songs for good'
+pair:
+  description: 'Title of a dialog.'
+  value: 'Is this the same recording?'
+same:
+  description: 'Choice for two songs.'
+  value: 'Yes, keep the better one'
+different:
+  description: 'Choice for two songs.'
+  value: 'No, keep both'
+export:
+  description: 'Title of a dialog.'
+  value: 'Copy music to'
+noTargets:
+  description: 'When no export target exists.'
+  value: 'No place to export to yet. Add one under "export" in {path}'
+  placeholders:
+    path: {type: string}
+quit:
+  description: 'Title of a dialog.'
+  value: 'Something is still running'
+quitSync:
+  description: 'Text of the question before quitting during a sync.'
+  value: 'Everything that is downloaded stays. The next sync goes on from there.'
+stay:
+  description: 'Choice when quitting.'
+  value: 'Stay here'
+stop:
+  description: 'Choice when quitting.'
+  value: 'Stop it and quit'
+suggest:
+  description: 'Title of a dialog.'
+  value: 'Let Claude suggest genres'
+model:
+  description: 'Label of a choice.'
+  value: 'Claude model'
+haiku:
+  description: 'Claude model.'
+  value: 'Haiku, cheapest, often wrong'
+sonnet:
+  description: 'Claude model.'
+  value: 'Sonnet, good, recommended'
+opus:
+  description: 'Claude model.'
+  value: 'Opus, better, 2x the price'
+fable:
+  description: 'Model choice.'
+  value: 'Fable, best, 4x the price'
+count:
+  description: 'Label of a choice.'
+  value: 'Genres at most'
+automatic:
+  description: 'Choice of how many genres: as many as the library needs.'
+  value: 'automatic'
+detail:
+  description: 'Label of a choice.'
+  value: 'How detailed'
+broad:
+  description: 'Choice of detail.'
+  value: 'broad'
+balanced:
+  description: 'Choice of detail.'
+  value: 'balanced'
+specific:
+  description: 'Choice of detail.'
+  value: 'specific'
+price:
+  description: 'Price of the questions.'
+  value: 'About {price} USD for {count} songs. You pay this once, new songs cost almost nothing.'
+  placeholders:
+    count: {type: string}
+    price: {type: string}
+priceNone:
+  description: 'When every song is already described.'
+  value: 'At most {price} USD, because Claude already knows your songs.'
+  placeholders:
+    price: {type: string}
+recheck:
+  description: 'Title of the dialog that checks genres again.'
+  value: 'Check genres with a better model'
+which:
+  description: 'Setting, songs that are checked.'
+  value: 'Songs'
+selected:
+  description: 'Songs that the user marked.'
+  value: 'Selected songs'
+uncertain:
+  description: 'Songs that Claude was not sure about.'
+  value: 'Uncertain songs'
+allSongs:
+  description: 'All songs of the library.'
+  value: 'All songs'
+recheckPrice:
+  description: 'Price of checking songs again.'
+  value: 'About {price} USD, Claude reads {count} songs. Your list of genres stays, and so does every genre that you chose yourself.'
+  placeholders:
+    count: {type: string}
+    price: {type: string}
+recheckNone:
+  description: 'When the chosen model knows nothing more.'
+  value: 'Costs nothing: this model or a better one already checked these songs. Choose a better model.'
+browser:
+  description: 'Title of the choice of a browser.'
+  value: 'Where do you use YouTube Premium?'
+browserText:
+  description: 'Explains the choice of a browser.'
+  value: 'M3owsic takes the YouTube login from this browser at every sync. The one you used last is on top.'
+noBrowser:
+  description: 'When no browser was found.'
+  value: 'No browser found on this computer'
+kind:
+  description: 'Title of the choice.'
+  value: 'What is this?'
+discard:
+  description: 'Title of a question.'
+  value: 'Remove {song}?'
+  placeholders:
+    song: {type: string}
+discardText:
+  description: 'Explains the removal of songs.'
+  value: 'This frees {size} MB. Your playlist on YouTube stays as it is, and no sync downloads this again. To bring it back, open Trash in the tab Playlists.'
+  placeholders:
+    size: {type: string}
+discardNo:
+  description: 'Option that removes nothing.'
+  value: 'No, keep it'
+discardTrash:
+  description: 'Option.'
+  value: 'Yes, move it to the trash'
+discardDelete:
+  description: 'Option.'
+  value: 'Yes, delete the file now'
+discardMany:
+  description: 'Title of a question about several songs.'
+  value: 'Remove the selected recordings ({count})?'
+  placeholders:
+    count: {type: string}
+volume:
+  description: 'Question about how loud songs should be.'
+  value: 'How loud should songs be?'
+volumeText:
+  description: 'Explains the question.'
+  value: 'All songs get the same loudness, so you do not have to change the volume between them. No quality is lost, and Off undoes it. Turn your speakers down before you go back to Off.'
+volumeOff:
+  description: 'Answer, no change of the volume.'
+  value: 'Off, every song as it came'
+volumeLoud:
+  description: 'Answer, a loud level.'
+  value: 'Loud, a little less than most songs have now'
+volumeBalanced:
+  description: 'Answer, a middle level.'
+  value: 'Balanced, like YouTube and Spotify'
+volumeQuiet:
+  description: 'Answer, a quiet level.'
+  value: 'Quiet, the most even'
+suggested:
+  description: 'Title when Claude is ready. The text below lists the genres.'
+  value: 'Claude suggests {count} genres'
+  placeholders:
+    count: {type: string}
+saveGenres:
+  description: 'Choice for new genres.'
+  value: 'Save them'
+seeGenres:
+  description: 'Choice for new genres. Opens the tab Genres, where they can be changed.'
+  value: 'Look at them first'
+oldGenres:
+  description: 'Choice for new genres. Drops them.'
+  value: 'Keep my old genres'
+dropGenres:
+  description: 'Choice for changed genres.'
+  value: 'Throw them away'
+unsaved:
+  description: 'Title of a question before changed genres are lost.'
+  value: 'Your new genres are not saved'
+unsavedText:
+  description: 'Text of the question before changed genres are lost.'
+  value: 'Your songs are sorted into them only after you save.'
+saveAndQuit:
+  description: 'Choice when quitting with unsaved genres.'
+  value: 'Save them and quit'
+quitUnsaved:
+  description: 'Choice when quitting with unsaved genres.'
+  value: 'Quit without them'

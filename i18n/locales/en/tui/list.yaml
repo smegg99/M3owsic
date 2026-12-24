@@ -1,0 +1,39 @@
+trash:
+  description: 'Name of the list with deleted songs.'
+  value: 'Trash'
+unsorted:
+  description: 'Name of the list of songs without a genre.'
+  value: 'Without a genre'
+covers:
+  description: 'Label, detailed styles that belong to a genre.'
+  value: 'Covers'
+songs:
+  description: 'Label with the number of songs.'
+  value: 'Songs'
+your_playlists:
+  description: 'Heading above the playlists that the user added.'
+  value: 'Your playlists'
+mixes:
+  description: 'Heading above the saved mixes.'
+  value: 'Mixes'
+other:
+  description: 'Heading above the trash.'
+  value: 'Other'
+length:
+  description: 'Label with the total playing time of a list.'
+  value: 'Length'
+hours:
+  description: 'Playing time of a list.'
+  value: '{hours} h {minutes} min'
+  placeholders:
+    hours: {type: string}
+    minutes: {type: string}
+genres:
+  description: 'Heading above the most common genres of a list.'
+  value: 'Genres'
+waiting:
+  description: 'Label of the number of songs that are not downloaded yet.'
+  value: 'Waiting'
+long:
+  description: 'Fact about a playlist, how many recordings are mixes, albums or noise.'
+  value: 'Long ones'

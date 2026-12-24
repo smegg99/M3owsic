@@ -1,0 +1,101 @@
+rootShort:
+  description: One-line description of m3owsic.
+  value: Keep YouTube Music playlists as files on this computer
+rootLong:
+  description: The paragraph shown above the command list.
+  value: >-
+    m3owsic downloads your YouTube Music playlists once, skips songs you already
+    have, sorts them by genre, and opens them in your music player.
+helpShort:
+  description: Description of the built-in help command.
+  value: Show help for any command
+completionShort:
+  description: Description of the built-in completion command.
+  value: Generate the shell completion script
+shellShort:
+  description: Description of one completion subcommand.
+  value: Generate completion for {shell}
+  placeholders:
+    shell: {type: string}
+configFlag:
+  description: Help for --config.
+  value: path to the config file
+langFlag:
+  description: Help for --lang.
+  value: 'language of all text: en or pl'
+colorFlag:
+  description: Help for --color.
+  value: 'when to use color: auto, always or never'
+jsonFlag:
+  description: Help for --json.
+  value: print the result as JSON on standard output
+helpFlag:
+  description: Help for --help.
+  value: show help for this command
+versionFlag:
+  description: Help for --version.
+  value: show the version
+usage:
+  description: Heading above the usage line.
+  value: 'Usage:'
+commands:
+  description: Heading above the command list.
+  value: 'Commands:'
+flags:
+  description: Heading above a command's own flags.
+  value: 'Flags:'
+globalFlags:
+  description: Heading above the flags every command has.
+  value: 'Global flags:'
+helpHint:
+  description: Last line of help; command is what to type.
+  value: 'Use "{command}" for more about a command.'
+  placeholders:
+    command: {type: string}
+invalidLanguage:
+  description: Error for an unknown --lang value.
+  value: 'unknown language "{value}", choose one of: {supported}'
+  placeholders:
+    value: {type: string}
+    supported: {type: string}
+invalidColor:
+  description: Error for an unknown --color value.
+  value: 'unknown color mode "{value}", choose auto, always or never'
+  placeholders:
+    value: {type: string}
+interrupted:
+  description: Shown when the user stops a command with Ctrl-C.
+  value: stopped
+noConfig:
+  description: 'Error when the config file is missing.'
+  value: 'there is no config yet, run m3owsic init'
+needsFlag:
+  description: 'Error when a question cannot be asked.'
+  value: 'this needs an answer, but there is no terminal. Use {flags}'
+  placeholders:
+    flags: {type: string}
+oneFlag:
+  description: 'Error when flags exclude each other.'
+  value: 'use only one of {flags}'
+  placeholders:
+    flags: {type: string}
+needsArgs:
+  description: 'Error for a wrong number of arguments.'
+  value: 'expected: {usage}'
+  placeholders:
+    usage: {type: string}
+yesNo:
+  description: 'Shown after a yes or no question.'
+  value: '[y/N]'
+yesLetter:
+  description: 'The letter that means yes.'
+  value: 'y'
+badValue:
+  description: 'Error for a flag with a wrong value.'
+  value: '{flag} must be one of: {allowed}'
+  placeholders:
+    allowed: {type: string}
+    flag: {type: string}
+cookiesReadable:
+  description: 'Error when other users can read the cookies file.'
+  value: 'the cookies file must be readable only by you, run: chmod 600 <file>'

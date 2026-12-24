@@ -1,0 +1,29 @@
+short:
+  description: 'Description of m3owsic login.'
+  value: 'Use YouTube Premium through your browser'
+long:
+  description: 'Long help of m3owsic login.'
+  value: 'Choose the browser in which you are signed in to YouTube Music with Premium. M3owsic then takes the login from it at every sync, so it stays valid while you are signed in there. The browser is tested before it is saved.'
+listFlag:
+  description: 'Help for --list.'
+  value: 'only show the browsers on this computer'
+found:
+  description: 'Title of the list of browsers.'
+  value: 'Browsers'
+ask:
+  description: 'Question below a numbered list of browsers.'
+  value: 'Number of the browser that is signed in to YouTube Premium'
+needsBrowser:
+  description: 'Error without a terminal.'
+  value: 'name the browser, m3owsic login --list shows them'
+noBrowser:
+  description: 'Error when no browser was found.'
+  value: 'no browser found, set premium.cookies in the config instead'
+noPremium:
+  description: 'Error when a login has no Premium.'
+  value: 'no YouTube Premium there. Open music.youtube.com in that browser, sign in to the account with Premium and try again'
+done:
+  description: 'After a browser was saved.'
+  value: 'YouTube Premium works with {browser}'
+  placeholders:
+    browser: {type: string}

@@ -1,0 +1,62 @@
+short:
+  description: 'Description of m3owsic export.'
+  value: 'Skopiuj playlisty jako foldery na pendrive, do auta lub odtwarzacza'
+long:
+  description: 'Longer help of m3owsic export.'
+  value: 'Cel ustawia się w konfiguracji w sekcji export: ścieżkę, format oraz playlisty, gatunki i miksy. Ponownie kopiowane są tylko zmienione utwory, a zmieniane i usuwane są tylko pliki zapisane przez m3owsic.'
+dryRunFlag:
+  description: 'Help for --dry-run.'
+  value: 'pokaż, co się stanie, i niczego nie zmieniaj'
+copying:
+  description: 'Step while songs are copied.'
+  value: 'Kopiowanie utworów'
+noTargets:
+  description: 'Error when the config has no targets.'
+  value: 'w konfiguracji nie ma jeszcze celu eksportu. Dodaj go w sekcji export: nazwę oraz jej path, format i include'
+unknown:
+  description: 'Error for an unknown target.'
+  value: 'nie ma celu eksportu "{name}". Znane: {known}'
+  placeholders:
+    known: {type: string}
+    name: {type: string}
+copied:
+  description: 'Row with the number of copied songs.'
+  value: 'skopiowane'
+renamed:
+  description: 'Row with the number of renamed files.'
+  value: 'przemianowane'
+removed:
+  description: 'Row with the number of removed files.'
+  value: 'usunięte'
+kept:
+  description: 'Row with the number of files that stay as they are.'
+  value: 'bez zmian'
+leftOut:
+  description: 'Row and heading for songs that did not fit.'
+  value: 'nie zmieściły się'
+size:
+  description: 'Row with the size of all songs.'
+  value: 'rozmiar'
+done:
+  description: 'After an export.'
+  value: 'Wszystko jest w {path}'
+  placeholders:
+    path: {type: string}
+dryRun:
+  description: 'After a dry run.'
+  value: 'Niczego nie zmieniono'
+noDrive:
+  description: 'Error when the target folder is missing.'
+  value: '{path} nie istnieje. Czy dysk jest podłączony?'
+  placeholders:
+    path: {type: string}
+foreign:
+  description: 'Error when a user file is in the way.'
+  value: 'm3owsic nie zapisał tego pliku i go nie zastąpi: {path}'
+  placeholders:
+    path: {type: string}
+manifest:
+  description: 'Error for a damaged list of written files.'
+  value: 'lista wyeksportowanych plików (.m3owsic.json) jest uszkodzona: {detail}. Usuń ją i foldery utworzone przez m3owsic, a potem wyeksportuj ponownie'
+  placeholders:
+    detail: {type: string}

@@ -1,0 +1,125 @@
+short:
+  description: 'Description of m3owsic sweep.'
+  value: 'Find the genres, mood, energy and vocals of your songs'
+genresFlag:
+  description: 'Help for --genres.'
+  value: 'how many genres at most, instead of as many as the library needs'
+detailFlag:
+  description: 'Help for --detail.'
+  value: 'broad, balanced or specific (from the config)'
+levelsFlag:
+  description: 'Help for --levels.'
+  value: '2 puts genres into families, 1 does not (from the config)'
+redescribeFlag:
+  description: 'Help for --redescribe.'
+  value: 'ask Claude about every song again'
+describing:
+  description: 'Step while Claude describes songs.'
+  value: 'Asking Claude about songs'
+grouping:
+  description: 'Step while Claude suggests genres.'
+  value: 'Finding genres'
+writing:
+  description: 'Step while genres are written into files.'
+  value: 'Writing genres into the songs'
+genres:
+  description: 'Heading above the suggested genres.'
+  value: 'Genres'
+unsorted:
+  description: 'Heading above songs that fit no genre.'
+  value: 'Songs without a genre'
+breaksMix:
+  description: 'Warning about a mix.'
+  value: 'The mix "{name}" uses the genre "{genre}", which would not exist'
+  placeholders:
+    genre: {type: string}
+    name: {type: string}
+breaksExport:
+  description: 'Warning about an export.'
+  value: 'The export "{name}" uses the genre "{genre}", which would not exist'
+  placeholders:
+    genre: {type: string}
+    name: {type: string}
+accepted:
+  description: 'After genres were accepted.'
+  value: 'Genres saved in the songs and playlist files'
+noAccess:
+  description: 'Error without access to Claude.'
+  value: 'no access to Claude. Sign in with "ant auth login", or set claude.api_key in the config'
+noSongs:
+  description: 'Error for a sweep without songs.'
+  value: 'the library has no songs yet, run m3owsic sync first'
+nothingToReview:
+  description: 'When no song needs a review.'
+  value: 'No song waits for your decision'
+long:
+  description: 'Longer help of m3owsic sweep.'
+  value: 'Claude describes every song that has no description yet, or one from a weaker model, and then suggests genres for the whole library. It shows the suggestion and changes nothing. The same command with --yes accepts exactly that suggestion. This uses paid Claude API access, and the price is shown first. Claude cannot hear the songs, so the result is an estimate. To change the list first, open m3owsic without a command.'
+yesFlag:
+  description: 'Help for --yes of sweep.'
+  value: 'accept the suggestion'
+price:
+  description: 'Line before a sweep asks Claude.'
+  value: '{count} songs, about {price} USD with {model}'
+  placeholders:
+    count: {type: string}
+    model: {type: string}
+    price: {type: string}
+listPrice:
+  description: 'Line before Claude makes another list from songs it already described.'
+  value: 'a new list for at most {price} USD with {model}, because Claude already knows your songs'
+  placeholders:
+    model: {type: string}
+    price: {type: string}
+next:
+  description: 'Hint under a suggestion that was only shown.'
+  value: 'Nothing changed. Accept this with m3owsic sweep --yes and the same options, or open m3owsic to edit it.'
+needsReview:
+  description: 'Hint after a sweep.'
+  value: 'Claude was not sure about {count} songs. Open m3owsic to check them, or list them with m3owsic review'
+  placeholders:
+    count: {type: string}
+reviewShort:
+  description: 'Description of m3owsic review.'
+  value: 'List songs whose genre is uncertain'
+reviewLong:
+  description: 'Longer help of m3owsic review.'
+  value: 'Lists the songs with the closest genres. m3owsic edit gives them a genre, and so does m3owsic without a command.'
+reviewTitle:
+  description: 'Heading above songs that wait for a genre.'
+  value: 'Songs that need a genre'
+reviewNext:
+  description: 'Hint under songs that wait for a genre.'
+  value: 'Give one a genre with m3owsic edit <number> --genre <name>, or open m3owsic.'
+recheckShort:
+  description: 'Description of m3owsic recheck.'
+  value: 'Let a better Claude model check the genres again'
+recheckLong:
+  description: 'Longer help of m3owsic recheck.'
+  value: 'Asks a better model about the songs that Claude was not sure about, or about all songs with --all, and sorts them into your genres again. The list of genres stays, and so does every genre that you chose yourself. Songs that this model or a better one already described cost nothing.'
+modelFlag:
+  description: 'Help for --model of recheck.'
+  value: 'Claude model, for example claude-fable-5-2 (from the config)'
+allFlag:
+  description: 'Help for --all of recheck.'
+  value: 'check every song, not only the uncertain ones'
+recheckYesFlag:
+  description: 'Help for --yes of recheck.'
+  value: 'do not ask before Claude is paid'
+askRecheck:
+  description: 'Question before paid questions.'
+  value: 'Ask {model} about {count} songs for about {price} USD?'
+  placeholders:
+    count: {type: string}
+    model: {type: string}
+    price: {type: string}
+rechecked:
+  description: 'After a better model checked songs.'
+  value: 'Checked songs: {count}, another genre: {moved}, still uncertain: {left}'
+  placeholders:
+    count: {type: string}
+    left: {type: string}
+    moved: {type: string}
+noGenres:
+  description: 'Error without a list of genres.'
+  value: 'there are no genres yet, run m3owsic sweep first'

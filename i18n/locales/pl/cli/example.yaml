@@ -1,0 +1,142 @@
+heading:
+  description: 'Heading of the examples in help.'
+  value: 'Przykłady:'
+init:
+  description: 'Examples in the help of m3owsic init. Lines with a command must stay valid.'
+  value: |-
+    # Wybierz folder na muzykę
+    m3owsic init --library ~/Music/M3owsic
+    # Użyj YouTube Premium
+    m3owsic init --browser firefox
+add:
+  description: 'Examples in the help of m3owsic add. Lines with a command must stay valid.'
+  value: |-
+    # Śledź playlistę
+    m3owsic add "https://music.youtube.com/playlist?list=PL..."
+    # Nadaj jej własną nazwę
+    m3owsic add "https://music.youtube.com/playlist?list=PL..." --name "Nocna jazda"
+remove:
+  description: 'Examples in the help of m3owsic remove. Lines with a command must stay valid.'
+  value: |-
+    # Przestań śledzić playlistę
+    m3owsic remove "Nocna jazda"
+sync:
+  description: 'Examples in the help of m3owsic sync. Lines with a command must stay valid.'
+  value: |-
+    # Pobierz nowe utwory
+    m3owsic sync
+    # Odczytaj wynik w skrypcie
+    m3owsic sync --json
+status:
+  description: 'Examples in the help of m3owsic status. Lines with a command must stay valid.'
+  value: |-
+    # Playlisty, gatunki i problemy
+    m3owsic status
+    # Utwory, których nie ma już na YouTube
+    m3owsic status --missing
+dupes:
+  description: 'Examples in the help of m3owsic dupes. Lines with a command must stay valid.'
+  value: |-
+    # Pokaż utwory, które mogą być takie same
+    m3owsic dupes
+    # Utwory 21 i 137 to to samo nagranie
+    m3owsic dupes resolve 21 137 --same
+dupesResolve:
+  description: 'Examples in the help of m3owsic dupes resolve. Lines with a command must stay valid.'
+  value: |-
+    # Zostaw jeden plik
+    m3owsic dupes resolve 21 137 --same
+    # Zostaw oba utwory
+    m3owsic dupes resolve 21 137 --different
+edit:
+  description: 'Examples in the help of m3owsic edit. Lines with a command must stay valid.'
+  value: |-
+    # Ustaw gatunki
+    m3owsic edit "kanro insomnia" --genre "Color Bass" --secondary "Future Bass,Dubstep"
+    # Popraw nazwy, podając numer utworu
+    m3owsic edit 57 --artist "Dashel & INDX8" --title "Virtual Arcane"
+    # Dodaj gatunek spoza listy
+    m3owsic edit 57 --genre "Hyperflip" --new-genre
+restore:
+  description: 'Examples in the help of m3owsic restore. Lines with a command must stay valid.'
+  value: |-
+    # Przywróć utwór z kosza
+    m3owsic restore "kanro insomnia"
+upgrade:
+  description: 'Examples in the help of m3owsic upgrade. Lines with a command must stay valid.'
+  value: |-
+    # Pobierz wersje Premium bez pytania
+    m3owsic upgrade --yes
+sweep:
+  description: 'Examples in the help of m3owsic sweep. Lines with a command must stay valid.'
+  value: |-
+    # Zobacz propozycję, a potem przyjmij właśnie ją
+    m3owsic sweep
+    m3owsic sweep --yes
+    # Poproś o maksymalnie 20 szczegółowych gatunków
+    m3owsic sweep --genres 20 --detail specific
+review:
+  description: 'Examples in the help of m3owsic review. Lines with a command must stay valid.'
+  value: |-
+    # Utwory, których Claude nie był pewien, z najbliższymi gatunkami
+    m3owsic review
+play:
+  description: 'Examples in the help of m3owsic play. Lines with a command must stay valid.'
+  value: |-
+    # Odtwórz playlistę losowo
+    m3owsic play "Nocna jazda"
+    # Odtwórz gatunek
+    m3owsic play "genre:Color Bass"
+    # Zachowaj kolejność
+    m3owsic play "Nocna jazda" --ordered
+mix:
+  description: 'Examples in the help of m3owsic mix. Lines with a command must stay valid.'
+  value: |-
+    # Nastrój
+    m3owsic mix "spokojny wieczór, bez wokalu"
+    # Okazja, mniej utworów
+    m3owsic mix "godzina mocnego dubstepu na siłownię" --count 15
+    # Utwory podobne do podanego
+    m3owsic mix "jak Kanro - Insomnia, ale wolniejsze"
+    # Zapisz jako playlistę i nie odtwarzaj
+    m3owsic mix "wesołe utwory na podróż" --save "Podróż" --no-play
+export:
+  description: 'Examples in the help of m3owsic export. Lines with a command must stay valid.'
+  value: |-
+    # Zobacz, co zostanie skopiowane
+    m3owsic export car --dry-run
+    # Skopiuj do celu "car" z konfiguracji
+    m3owsic export car
+service:
+  description: 'Examples in the help of m3owsic service. Lines with a command must stay valid.'
+  value: |-
+    # Sprawdź, czy synchronizacja w tle działa
+    m3owsic service
+    # Włącz ją
+    m3owsic service install
+doctor:
+  description: 'Examples in the help of m3owsic doctor. Lines with a command must stay valid.'
+  value: |-
+    # Sprawdź programy, konfigurację i dostęp
+    m3owsic doctor
+login:
+  description: 'Examples in the help of m3owsic login. Lines with a command must stay valid.'
+  value: |-
+    # Wybierz z listy
+    m3owsic login
+    # Podaj przeglądarkę
+    m3owsic login firefox
+rename:
+  description: 'Examples in the help of m3owsic rename. Lines with a command must stay valid.'
+  value: |-
+    # Zmienia się tylko nazwa na tym komputerze
+    m3owsic rename "Weeb" "Night Drive"
+volume:
+  description: 'Examples in the help of m3owsic volume. Lines with a command must stay valid.'
+  value: |-
+    # Pokaż poziom
+    m3owsic volume
+    # Wyrównaj głośność wszystkich utworów
+    m3owsic volume balanced
+    # Przywróć dawną głośność
+    m3owsic volume off

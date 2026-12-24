@@ -1,0 +1,66 @@
+ok:
+  description: State word for a step that finished.
+  value: ok
+failed:
+  description: State word for a step that did not finish.
+  value: failed
+skipped:
+  description: State word for a step that had nothing to do.
+  value: skipped
+waiting:
+  description: State word for a step that has not started.
+  value: waiting
+running:
+  description: State word for a step that is running now.
+  value: running
+warning:
+  description: State word for a line that reports something suspicious.
+  value: warning
+stale:
+  description: State word for output that no longer matches its source.
+  value: stale
+short:
+  description: 'Description of m3owsic status.'
+  value: 'Show playlists, songs and open problems'
+playlists:
+  description: 'Heading of the playlist table.'
+  value: 'Playlists'
+library:
+  description: 'Heading of the library numbers.'
+  value: 'Library'
+songs:
+  description: 'Row with the number of songs.'
+  value: 'songs'
+unsorted:
+  description: 'Row with the number of songs without a genre.'
+  value: 'without a genre'
+uncertain:
+  description: 'Row with pairs the user has to decide.'
+  value: 'possible duplicates, see m3owsic dupes'
+trashed:
+  description: 'Row with songs in the trash.'
+  value: 'in the trash'
+unwanted:
+  description: 'Row with songs the user deleted.'
+  value: 'deleted by you'
+lastSync:
+  description: 'Row with the time of the last sync.'
+  value: 'last sync'
+never:
+  description: 'Value when no sync ran yet.'
+  value: 'never'
+genres:
+  description: 'Heading of the genres in status.'
+  value: 'Genres'
+mixes:
+  description: 'Heading of the mixes in status.'
+  value: 'Mixes'
+missing:
+  description: 'Row with songs that could not be downloaded.'
+  value: 'could not be downloaded, see m3owsic status --missing'
+missingTitle:
+  description: 'Heading of the songs that could not be downloaded.'
+  value: 'Could not be downloaded'
+missingFlag:
+  description: 'Help for --missing.'
+  value: 'list the songs that could not be downloaded'

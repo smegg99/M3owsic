@@ -1,0 +1,280 @@
+genreFor:
+  description: 'Title of the genre dialog.'
+  value: 'Gatunek dla {song}'
+  placeholders:
+    song: {type: string}
+genreForMany:
+  description: 'Title of the genre dialog.'
+  value: 'Gatunek dla utworów: {count}'
+  placeholders:
+    count: {type: string}
+left:
+  description: 'How many songs still need a genre.'
+  value: 'zostało: {count}'
+  placeholders:
+    count: {type: string}
+typeGenre:
+  description: 'Placeholder of the genre field.'
+  value: 'Pisz, aby znaleźć gatunek'
+closest:
+  description: 'Next to a genre that is near.'
+  value: 'najbliższy'
+near:
+  description: 'Next to a genre that is near.'
+  value: 'podobny'
+main:
+  description: 'Next to the main genre.'
+  value: 'główny'
+newGenre:
+  description: 'Entry for a genre that does not exist yet.'
+  value: '+ Nowy gatunek: {name}'
+  placeholders:
+    name: {type: string}
+noGenre:
+  description: 'Entry to leave a song without a genre.'
+  value: 'Bez gatunku'
+willSave:
+  description: 'What Enter saves.'
+  value: 'Enter zapisze: {genres}'
+  placeholders:
+    genres: {type: string}
+names:
+  description: 'Title of a dialog.'
+  value: 'Popraw nazwy'
+artist:
+  description: 'Field label.'
+  value: 'Wykonawca'
+title:
+  description: 'Field label.'
+  value: 'Tytuł'
+rename:
+  description: 'Title of a dialog.'
+  value: 'Nowa nazwa dla {name}'
+  placeholders:
+    name: {type: string}
+merge:
+  description: 'Title of a dialog.'
+  value: 'Połącz {genre} z'
+  placeholders:
+    genre: {type: string}
+addGenre:
+  description: 'Title of a dialog.'
+  value: 'Nowy gatunek'
+mix:
+  description: 'Title of a dialog.'
+  value: 'Czego chcesz posłuchać?'
+mixHint:
+  description: 'Example in an empty field.'
+  value: 'spokojny wieczór, bez wokalu'
+mixName:
+  description: 'Title of a dialog.'
+  value: 'Nazwa miksu'
+addPlaylist:
+  description: 'Title of a dialog.'
+  value: 'Link do playlisty z YouTube Music'
+addPlaylistHint:
+  description: 'Example in an empty field.'
+  value: 'https://music.youtube.com/playlist?list=...'
+removeList:
+  description: 'Title of a dialog.'
+  value: 'Usunąć {name}?'
+  placeholders:
+    name: {type: string}
+removeListText:
+  description: 'Text above the choices when a list is removed.'
+  value: 'Utwory, których nie ma na innej liście: {count} ({size} MB). Pozostałe i tak zostaną.'
+  placeholders:
+    count: {type: string}
+    size: {type: string}
+keepSongs:
+  description: 'Choice when a list is removed.'
+  value: 'Zostaw utwory'
+trashSongs:
+  description: 'Choice when a list is removed.'
+  value: 'Przenieś utwory do kosza'
+deleteSongs:
+  description: 'Choice when a list is removed.'
+  value: 'Usuń utwory na zawsze'
+pair:
+  description: 'Title of a dialog.'
+  value: 'Czy to to samo nagranie?'
+same:
+  description: 'Choice for two songs.'
+  value: 'Tak, zostaw lepszy'
+different:
+  description: 'Choice for two songs.'
+  value: 'Nie, zostaw oba'
+export:
+  description: 'Title of a dialog.'
+  value: 'Skopiuj muzykę do'
+noTargets:
+  description: 'When no export target exists.'
+  value: 'Nie ma jeszcze miejsca eksportu. Dodaj je w sekcji "export" w {path}'
+  placeholders:
+    path: {type: string}
+quit:
+  description: 'Title of a dialog.'
+  value: 'Coś jeszcze działa'
+quitSync:
+  description: 'Text of the question before quitting during a sync.'
+  value: 'Wszystko, co już pobrano, zostaje. Następna synchronizacja ruszy od tego miejsca.'
+stay:
+  description: 'Choice when quitting.'
+  value: 'Zostań tutaj'
+stop:
+  description: 'Choice when quitting.'
+  value: 'Przerwij i zakończ'
+suggest:
+  description: 'Title of a dialog.'
+  value: 'Niech Claude zaproponuje gatunki'
+model:
+  description: 'Label of a choice.'
+  value: 'Model Claude'
+haiku:
+  description: 'Claude model.'
+  value: 'Haiku, najtańszy, często się myli'
+sonnet:
+  description: 'Claude model.'
+  value: 'Sonnet, dobry, zalecany'
+opus:
+  description: 'Claude model.'
+  value: 'Opus, lepszy, 2x drożej'
+fable:
+  description: 'Model choice.'
+  value: 'Fable, najlepszy, 4x drożej'
+count:
+  description: 'Label of a choice.'
+  value: 'Najwyżej gatunków'
+automatic:
+  description: 'Choice of how many genres: as many as the library needs.'
+  value: 'automatycznie'
+detail:
+  description: 'Label of a choice.'
+  value: 'Szczegółowość'
+broad:
+  description: 'Choice of detail.'
+  value: 'ogólnie'
+balanced:
+  description: 'Choice of detail.'
+  value: 'średnio'
+specific:
+  description: 'Choice of detail.'
+  value: 'szczegółowo'
+price:
+  description: 'Price of the questions.'
+  value: 'Około {price} USD za utwory: {count}. Płacisz raz, nowe utwory nie kosztują prawie nic.'
+  placeholders:
+    count: {type: string}
+    price: {type: string}
+priceNone:
+  description: 'When every song is already described.'
+  value: 'Najwyżej {price} USD, bo Claude zna już twoje utwory.'
+  placeholders:
+    price: {type: string}
+recheck:
+  description: 'Title of the dialog that checks genres again.'
+  value: 'Sprawdź gatunki lepszym modelem'
+which:
+  description: 'Setting, songs that are checked.'
+  value: 'Utwory'
+selected:
+  description: 'Songs that the user marked.'
+  value: 'Zaznaczone utwory'
+uncertain:
+  description: 'Songs that Claude was not sure about.'
+  value: 'Niepewne utwory'
+allSongs:
+  description: 'All songs of the library.'
+  value: 'Wszystkie utwory'
+recheckPrice:
+  description: 'Price of checking songs again.'
+  value: 'Około {price} USD, liczba utworów dla Claude: {count}. Lista gatunków i gatunki wybrane przez ciebie się nie zmienią.'
+  placeholders:
+    count: {type: string}
+    price: {type: string}
+recheckNone:
+  description: 'When the chosen model knows nothing more.'
+  value: 'Bez kosztów: ten lub lepszy model już sprawdził te utwory. Wybierz lepszy model.'
+browser:
+  description: 'Title of the choice of a browser.'
+  value: 'Gdzie używasz YouTube Premium?'
+browserText:
+  description: 'Explains the choice of a browser.'
+  value: 'M3owsic bierze logowanie YouTube z tej przeglądarki przy każdej synchronizacji. Ostatnio używana jest na górze.'
+noBrowser:
+  description: 'When no browser was found.'
+  value: 'Nie znaleziono przeglądarki na tym komputerze'
+kind:
+  description: 'Title of the choice.'
+  value: 'Co to jest?'
+discard:
+  description: 'Title of a question.'
+  value: 'Usunąć {song}?'
+  placeholders:
+    song: {type: string}
+discardText:
+  description: 'Explains the removal of songs.'
+  value: 'Zwolni to {size} MB. Playlista na YouTube się nie zmieni, a synchronizacja nie pobierze tego ponownie. Aby przywrócić, otwórz Kosz w zakładce Playlisty.'
+  placeholders:
+    size: {type: string}
+discardNo:
+  description: 'Option that removes nothing.'
+  value: 'Nie, zostaw'
+discardTrash:
+  description: 'Option.'
+  value: 'Tak, przenieś do kosza'
+discardDelete:
+  description: 'Option.'
+  value: 'Tak, usuń plik od razu'
+discardMany:
+  description: 'Title of a question about several songs.'
+  value: 'Usunąć zaznaczone nagrania ({count})?'
+  placeholders:
+    count: {type: string}
+volume:
+  description: 'Question about how loud songs should be.'
+  value: 'Jak głośne mają być utwory?'
+volumeText:
+  description: 'Explains the question.'
+  value: 'Wszystkie utwory będą tak samo głośne, więc nie trzeba zmieniać głośności między nimi. Jakość się nie pogarsza, a Wyłączone to cofa. Zanim wrócisz do Wyłączone, ścisz głośniki.'
+volumeOff:
+  description: 'Answer, no change of the volume.'
+  value: 'Wyłączone, każdy utwór jak w oryginale'
+volumeLoud:
+  description: 'Answer, a loud level.'
+  value: 'Głośno, trochę ciszej niż większość utworów teraz'
+volumeBalanced:
+  description: 'Answer, a middle level.'
+  value: 'Średnio, jak YouTube i Spotify'
+volumeQuiet:
+  description: 'Answer, a quiet level.'
+  value: 'Cicho, najrówniej'
+suggested:
+  description: 'Title when Claude is ready. The text below lists the genres.'
+  value: 'Claude proponuje gatunki ({count})'
+  placeholders:
+    count: {type: string}
+saveGenres:
+  description: 'Choice for new genres.'
+  value: 'Zapisz je'
+seeGenres:
+  description: 'Choice for new genres. Opens the tab Genres, where they can be changed.'
+  value: 'Najpierw je obejrzyj'
+oldGenres:
+  description: 'Choice for new genres. Drops them.'
+  value: 'Zostaw moje stare gatunki'
+dropGenres:
+  description: 'Choice for changed genres.'
+  value: 'Odrzuć je'
+unsaved:
+  description: 'Title of a question before changed genres are lost.'
+  value: 'Nowe gatunki nie są zapisane'
+unsavedText:
+  description: 'Text of the question before changed genres are lost.'
+  value: 'Utwory trafią do nich dopiero po zapisaniu.'
+saveAndQuit:
+  description: 'Choice when quitting with unsaved genres.'
+  value: 'Zapisz je i zakończ'
+quitUnsaved:
+  description: 'Choice when quitting with unsaved genres.'
+  value: 'Zakończ bez nich'

@@ -1,0 +1,151 @@
+syncing:
+  description: 'Running work.'
+  value: 'Synchronizacja'
+suggesting:
+  description: 'Running work.'
+  value: 'Claude czyta tytuły'
+mixing:
+  description: 'Running work. The description is what the person asked for.'
+  value: 'Claude wybiera utwory: {description}'
+  placeholders:
+    description: {type: string}
+exporting:
+  description: 'Running work. The name is an export target.'
+  value: 'Kopiowanie: {name}'
+  placeholders:
+    name: {type: string}
+accepting:
+  description: 'Running work.'
+  value: 'Zapisywanie gatunków'
+rechecking:
+  description: 'Running work, while a better model checks songs. The name is a genre, a playlist or a group such as all songs.'
+  value: 'Sprawdzanie gatunków: {name}'
+  placeholders:
+    name: {type: string}
+adding:
+  description: 'Running work.'
+  value: 'Czytanie playlisty'
+syncDone:
+  description: 'After a sync without changes.'
+  value: 'Wszystko jest aktualne'
+genreSaved:
+  description: 'After a genre was set.'
+  value: '{song}: {genres}'
+  placeholders:
+    genres: {type: string}
+    song: {type: string}
+genresSaved:
+  description: 'After genres were set for several songs.'
+  value: 'Utwory: {count}, gatunek: {genres}'
+  placeholders:
+    count: {type: string}
+    genres: {type: string}
+listSaved:
+  description: 'After the genre list was saved.'
+  value: 'Gatunki zapisane'
+rechecked:
+  description: 'After a better model checked songs.'
+  value: 'Sprawdzone utwory: {count}, inny gatunek: {moved}'
+  placeholders:
+    count: {type: string}
+    moved: {type: string}
+noGenres:
+  description: 'When there is no list of genres yet.'
+  value: 'Nie ma jeszcze gatunków. Najpierw naciśnij n na karcie Gatunki'
+allChosen:
+  description: 'When every song has a genre from the user.'
+  value: 'Gatunki tych utworów wybrano ręcznie, więc zostają'
+namesSaved:
+  description: 'After names were changed.'
+  value: 'Zapisano jako {song}'
+  placeholders:
+    song: {type: string}
+playing:
+  description: 'After a player was opened.'
+  value: 'Odtwarzanie: {name}, utwory: {count}'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+mixSaved:
+  description: 'After a mix was saved.'
+  value: '{name} jest teraz na twoich listach'
+  placeholders:
+    name: {type: string}
+added:
+  description: 'After a playlist was added.'
+  value: 'Dodano {name}, trwa pobieranie utworów: {count}'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+removed:
+  description: 'After a list was removed.'
+  value: 'Usunięto {name}'
+  placeholders:
+    name: {type: string}
+removedSongs:
+  description: 'After a list was removed together with its songs.'
+  value: 'Usunięto: {name}, razem z utworami: {count}'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+restored:
+  description: 'After a song came back.'
+  value: '{song} jest z powrotem'
+  placeholders:
+    song: {type: string}
+exported:
+  description: 'After an export.'
+  value: 'Gotowe: {name}, nowe pliki: {count}, nie zmieściło się: {left}'
+  placeholders:
+    count: {type: string}
+    left: {type: string}
+    name: {type: string}
+busy:
+  description: 'When work is already running.'
+  value: 'Poczekaj, nadal trwa: {task}'
+  placeholders:
+    task: {type: string}
+stopped:
+  description: 'After work was cancelled.'
+  value: 'Przerwano'
+failed:
+  description: 'Part of the result of a sync.'
+  value: 'Nieudane: {count}, zobacz Do zrobienia'
+  placeholders:
+    count: {type: string}
+signingIn:
+  description: 'Running work.'
+  value: 'Sprawdzanie YouTube Premium'
+signedIn:
+  description: 'After a browser was chosen.'
+  value: 'YouTube Premium działa z przeglądarką {browser}'
+  placeholders:
+    browser: {type: string}
+kindSaved:
+  description: 'After the type of a recording was set.'
+  value: 'Zapisano jako {kind}: {song}'
+  placeholders:
+    kind: {type: string}
+    song: {type: string}
+discarded:
+  description: 'After songs were removed.'
+  value: 'Usunięto: {song}'
+  placeholders:
+    song: {type: string}
+renamed:
+  description: 'After a playlist or a mix got another name.'
+  value: '{old} nazywa się teraz {name}'
+  placeholders:
+    name: {type: string}
+    old: {type: string}
+otherSync:
+  description: 'Running work, while the background sync or another window works.'
+  value: 'Czekanie na inną synchronizację'
+settingVolume:
+  description: 'While the volume of songs changes.'
+  value: 'Ustawianie głośności'
+volumeSet:
+  description: 'After the volume of songs changed.'
+  value: 'Utwory ze zmienioną głośnością: {count}'
+  placeholders:
+    count: {type: string}

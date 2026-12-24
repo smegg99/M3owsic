@@ -1,0 +1,90 @@
+searchSongs:
+  description: 'Placeholder of the search field.'
+  value: 'Search by title, artist or genre'
+search:
+  description: 'Placeholder of the search field.'
+  value: 'Search'
+position:
+  description: 'Position in a list.'
+  value: '{at} of {total}'
+  placeholders:
+    at: {type: string}
+    total: {type: string}
+marked:
+  description: 'How many songs are selected.'
+  value: '{count} selected'
+  placeholders:
+    count: {type: string}
+inside:
+  description: 'Which list the songs are from.'
+  value: '{name}, esc shows all songs'
+  placeholders:
+    name: {type: string}
+synced:
+  description: 'Time of the last sync.'
+  value: 'synced {time}'
+  placeholders:
+    time: {type: string}
+neverSynced:
+  description: 'Before the first sync.'
+  value: 'not synced yet'
+loading:
+  description: 'While the library is read.'
+  value: 'Reading your library'
+tooSmall:
+  description: 'When the terminal window is too small.'
+  value: 'Please make this window bigger, at least {width} x {height}'
+  placeholders:
+    height: {type: string}
+    width: {type: string}
+noSongs:
+  description: 'Empty library.'
+  value: 'No songs yet. Add a playlist in Playlists, then press s to sync.'
+noMatch:
+  description: 'Empty search result.'
+  value: 'Nothing found'
+noLists:
+  description: 'No lists yet.'
+  value: 'Press a to add a playlist from YouTube Music.'
+noGenres:
+  description: 'No genres yet.'
+  value: 'No genres yet. Press n and Claude suggests a list for your music. You can change it before anything is saved.'
+allDone:
+  description: 'Nothing to do.'
+  value: 'All done. Nothing needs you right now.'
+unsaved:
+  description: 'Above genres that were changed.'
+  value: 'Not saved yet. Enter saves, esc discards.'
+running:
+  description: 'Header, when several tasks run at the same time.'
+  value: '{count} running'
+  placeholders:
+    count: {type: string}
+quitting:
+  description: 'Bottom line after a person quit while something is written.'
+  value: 'Quits when everything is saved. Press q to quit now.'
+saving:
+  description: 'While changes are written.'
+  value: 'Saving'
+waiting:
+  description: 'When changes wait for a sync to end.'
+  value: 'Changes are saved after the sync'
+helpTitle:
+  description: 'Title of the list of keys.'
+  value: 'Keys'
+longHidden:
+  description: 'Below the songs. Long recordings are mixes, albums and noise.'
+  value: 'long recordings hidden: {count}, v shows them'
+  placeholders:
+    count: {type: string}
+longOnly:
+  description: 'Below the list when it shows only long recordings.'
+  value: 'long recordings only, v shows everything'
+longToo:
+  description: 'Below the list when it shows everything.'
+  value: 'with long recordings: {count}, v hides them'
+  placeholders:
+    count: {type: string}
+nothingHere:
+  description: 'The view that the user chose is empty.'
+  value: 'Nothing here. Press v to see the other recordings.'

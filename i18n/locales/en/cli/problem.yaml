@@ -1,0 +1,46 @@
+refused:
+  description: 'YouTube blocks requests.'
+  value: 'YouTube refuses requests. Downloads stopped, try again in a few hours'
+downloads:
+  description: 'Repeated download errors.'
+  value: 'Downloads stopped after several failures: {detail}'
+  placeholders:
+    detail: {type: string}
+disk:
+  description: 'Too little disk space.'
+  value: 'Downloads stopped, free disk space: {detail}'
+  placeholders:
+    detail: {type: string}
+claude:
+  description: 'Claude could not be used.'
+  value: 'New songs are not sorted yet, Claude is unavailable: {detail}'
+  placeholders:
+    detail: {type: string}
+removals:
+  description: 'A playlist lost most of its songs.'
+  value: 'More than half of the songs disappeared from: {detail}. Nothing was removed. If this is right, run m3owsic sync --accept-removals'
+  placeholders:
+    detail: {type: string}
+missing:
+  description: 'Many files are missing.'
+  value: 'Missing song files: {detail}. Is the drive connected? If you deleted them, run m3owsic sync --accept-missing'
+  placeholders:
+    detail: {type: string}
+dropped:
+  description: 'A playlist left the config by hand.'
+  value: 'No longer in the config: {detail}. Decide about the songs with m3owsic remove <name>'
+  placeholders:
+    detail: {type: string}
+partial:
+  description: 'YouTube does not list a whole playlist.'
+  value: 'YouTube shows only a part of: {detail}. Songs you remove there are not noticed'
+  placeholders:
+    detail: {type: string}
+review:
+  description: 'Songs wait for a decision.'
+  value: 'Songs that need your decision about the genre: {count}. Run m3owsic review'
+  placeholders:
+    count: {type: string}
+premium:
+  description: 'The cookies stopped giving Premium quality.'
+  value: 'YouTube Premium does not work with your login, so nothing was downloaded in lower quality. Choose your browser: m3owsic login'

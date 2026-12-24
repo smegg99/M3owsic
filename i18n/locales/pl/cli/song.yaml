@@ -1,0 +1,80 @@
+editShort:
+  description: 'Description of m3owsic edit.'
+  value: 'Popraw wykonawcę, tytuł lub gatunki utworu'
+artistFlag:
+  description: 'Help for --artist.'
+  value: 'nowy wykonawca'
+titleFlag:
+  description: 'Help for --title.'
+  value: 'nowy tytuł'
+genreFlag:
+  description: 'Help for --genre.'
+  value: 'główny gatunek albo puste, aby usunąć'
+secondaryFlag:
+  description: 'Help for --secondary.'
+  value: 'inne gatunki, oddzielone przecinkami'
+saved:
+  description: 'After a song was edited.'
+  value: 'Zapisano {song}'
+  placeholders:
+    song: {type: string}
+restoreShort:
+  description: 'Description of m3owsic restore.'
+  value: 'Przywróć utwór z kosza lub taki, który usunięto'
+restored:
+  description: 'After a song was restored.'
+  value: 'Z powrotem w bibliotece: {song}'
+  placeholders:
+    song: {type: string}
+none:
+  description: 'Error when no song matches.'
+  value: 'żaden utwór nie pasuje do "{query}"'
+  placeholders:
+    query: {type: string}
+several:
+  description: 'Error when several songs match.'
+  value: 'kilka utworów pasuje do "{query}", użyj numeru:'
+  placeholders:
+    query: {type: string}
+notRestorable:
+  description: 'Error for a song that is still there.'
+  value: 'tego utworu nie ma w koszu i nie został usunięty'
+noFile:
+  description: 'Error for a song whose file is gone.'
+  value: 'ten utwór nie ma pliku w bibliotece, przywróć go: m3owsic restore'
+upgradeShort:
+  description: 'Description of m3owsic upgrade.'
+  value: 'Zastąp utwory wersjami w jakości Premium'
+upgradeYesFlag:
+  description: 'Help for --yes of upgrade.'
+  value: 'zacznij bez pytania'
+askUpgrade:
+  description: 'Question before an upgrade.'
+  value: 'Sprawdzić {count} utworów pod kątem lepszej jakości? Zajmie to około {minutes} min'
+  placeholders:
+    count: {type: string}
+    minutes: {type: string}
+upgradeNeedsLogin:
+  description: 'Error when no login is configured.'
+  value: 'lepsza jakość wymaga YouTube Premium: uruchom m3owsic login'
+editLong:
+  description: 'Longer help of m3owsic edit.'
+  value: 'Utwór to jego numer albo kilka słów z wykonawcy i tytułu. W gatunku może być literówka, wybrany zostanie najbliższy z twojej listy. Ustawione tu wartości nigdy nie są zmieniane automatycznie.'
+newGenreFlag:
+  description: 'Help for --new-genre.'
+  value: 'pozwól na gatunek spoza twojej listy'
+genreMeant:
+  description: 'Line when a typed genre was replaced by a known one.'
+  value: 'Dla "{typed}" użyto gatunku {genre}'
+  placeholders:
+    genre: {type: string}
+    typed: {type: string}
+unknownGenre:
+  description: 'Error for a genre that is not in the list.'
+  value: '"{typed}" nie ma na twojej liście. Najbliższe: {genres}. Użyj --new-genre, aby dodać ten gatunek.'
+  placeholders:
+    genres: {type: string}
+    typed: {type: string}
+kindFlag:
+  description: 'Help for --kind.'
+  value: 'czym jest nagranie: song, mix, album, sound lub talk'

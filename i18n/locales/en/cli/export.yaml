@@ -1,0 +1,62 @@
+short:
+  description: 'Description of m3owsic export.'
+  value: 'Copy playlists as folders to a USB drive, a car or a player'
+long:
+  description: 'Longer help of m3owsic export.'
+  value: 'A target is set in the config under export, with a path, a format and the playlists, genres and mixes to include. Only songs that changed are copied again, and only files that m3owsic wrote are changed or deleted.'
+dryRunFlag:
+  description: 'Help for --dry-run.'
+  value: 'show what would happen and change nothing'
+copying:
+  description: 'Step while songs are copied.'
+  value: 'Copying songs'
+noTargets:
+  description: 'Error when the config has no targets.'
+  value: 'the config has no export target yet. Add one under export: a name with its path, format and include'
+unknown:
+  description: 'Error for an unknown target.'
+  value: 'no export target is called "{name}". Known: {known}'
+  placeholders:
+    known: {type: string}
+    name: {type: string}
+copied:
+  description: 'Row with the number of copied songs.'
+  value: 'copied'
+renamed:
+  description: 'Row with the number of renamed files.'
+  value: 'renamed'
+removed:
+  description: 'Row with the number of removed files.'
+  value: 'removed'
+kept:
+  description: 'Row with the number of files that stay as they are.'
+  value: 'unchanged'
+leftOut:
+  description: 'Row and heading for songs that did not fit.'
+  value: 'did not fit'
+size:
+  description: 'Row with the size of all songs.'
+  value: 'size'
+done:
+  description: 'After an export.'
+  value: 'Everything is on {path}'
+  placeholders:
+    path: {type: string}
+dryRun:
+  description: 'After a dry run.'
+  value: 'Nothing was changed'
+noDrive:
+  description: 'Error when the target folder is missing.'
+  value: '{path} does not exist. Is the drive connected?'
+  placeholders:
+    path: {type: string}
+foreign:
+  description: 'Error when a user file is in the way.'
+  value: 'm3owsic did not write this file and does not replace it: {path}'
+  placeholders:
+    path: {type: string}
+manifest:
+  description: 'Error for a damaged list of written files.'
+  value: 'the list of exported files (.m3owsic.json) is damaged: {detail}. Delete it and the folders that m3owsic made, then export again'
+  placeholders:
+    detail: {type: string}

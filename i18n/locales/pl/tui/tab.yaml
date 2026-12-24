@@ -1,0 +1,12 @@
+songs:
+  description: 'Tab with all songs.'
+  value: 'Utwory'
+lists:
+  description: 'Tab with playlists and mixes.'
+  value: 'Playlisty'
+genres:
+  description: 'Tab with the genre list.'
+  value: 'Gatunki'
+todo:
+  description: 'Tab with things that wait for a person.'
+  value: 'Do zrobienia'

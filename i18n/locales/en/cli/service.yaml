@@ -1,0 +1,33 @@
+short:
+  description: 'Description of m3owsic service.'
+  value: 'Sync in the background'
+long:
+  description: 'Longer help of m3owsic service.'
+  value: 'A systemd timer of your user runs m3owsic sync while you are logged in, every sync_every from the config. Run install again after changing sync_every.'
+installShort:
+  description: 'Description of m3owsic service install.'
+  value: 'Start the timer, or apply changed settings'
+uninstallShort:
+  description: 'Description of m3owsic service uninstall.'
+  value: 'Stop and remove the timer'
+installed:
+  description: 'After the timer was installed.'
+  value: 'The playlists are synced in the background every {every}'
+  placeholders:
+    every: {type: string}
+uninstalled:
+  description: 'After the timer was removed.'
+  value: 'The background sync is removed'
+temporary:
+  description: 'Error when m3owsic runs from a temporary folder.'
+  value: 'm3owsic is in a temporary folder, so the timer would stop working. Install it first with just install'
+newSongs:
+  description: 'Title of the notification about new songs.'
+  value: 'New songs: {count}'
+  placeholders:
+    count: {type: string}
+moreSongs:
+  description: 'Last line of the notification about new songs.'
+  value: 'and more: {count}'
+  placeholders:
+    count: {type: string}

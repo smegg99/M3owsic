@@ -1,0 +1,46 @@
+refused:
+  description: 'YouTube blocks requests.'
+  value: 'YouTube odrzuca zapytania. Pobieranie wstrzymane, spróbuj za kilka godzin'
+downloads:
+  description: 'Repeated download errors.'
+  value: 'Pobieranie wstrzymane po kilku błędach: {detail}'
+  placeholders:
+    detail: {type: string}
+disk:
+  description: 'Too little disk space.'
+  value: 'Pobieranie wstrzymane, wolne miejsce na dysku: {detail}'
+  placeholders:
+    detail: {type: string}
+claude:
+  description: 'Claude could not be used.'
+  value: 'Nowe utwory nie są jeszcze posortowane, Claude jest niedostępny: {detail}'
+  placeholders:
+    detail: {type: string}
+removals:
+  description: 'A playlist lost most of its songs.'
+  value: 'Zniknęła ponad połowa utworów z: {detail}. Nic nie usunięto. Jeśli tak ma być, uruchom m3owsic sync --accept-removals'
+  placeholders:
+    detail: {type: string}
+missing:
+  description: 'Many files are missing.'
+  value: 'Brakujące pliki utworów: {detail}. Czy dysk jest podłączony? Jeśli pliki usunięto celowo, uruchom m3owsic sync --accept-missing'
+  placeholders:
+    detail: {type: string}
+dropped:
+  description: 'A playlist left the config by hand.'
+  value: 'Nie ma już w konfiguracji: {detail}. Zdecyduj o utworach: m3owsic remove <nazwa>'
+  placeholders:
+    detail: {type: string}
+partial:
+  description: 'YouTube does not list a whole playlist.'
+  value: 'YouTube pokazuje tylko część: {detail}. Usunięcie utworów z tych playlist nie zostanie zauważone'
+  placeholders:
+    detail: {type: string}
+review:
+  description: 'Songs wait for a decision.'
+  value: 'Utwory czekające na twoją decyzję o gatunku: {count}. Uruchom m3owsic review'
+  placeholders:
+    count: {type: string}
+premium:
+  description: 'The cookies stopped giving Premium quality.'
+  value: 'YouTube Premium nie działa z Twoim logowaniem, więc nic nie pobrano w gorszej jakości. Wybierz przeglądarkę: m3owsic login'

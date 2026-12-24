@@ -1,0 +1,142 @@
+heading:
+  description: 'Heading of the examples in help.'
+  value: 'Examples:'
+init:
+  description: 'Examples in the help of m3owsic init. Lines with a command must stay valid.'
+  value: |-
+    # Choose the music folder
+    m3owsic init --library ~/Music/M3owsic
+    # Use YouTube Premium
+    m3owsic init --browser firefox
+add:
+  description: 'Examples in the help of m3owsic add. Lines with a command must stay valid.'
+  value: |-
+    # Follow a playlist
+    m3owsic add "https://music.youtube.com/playlist?list=PL..."
+    # Give it your own name
+    m3owsic add "https://music.youtube.com/playlist?list=PL..." --name "Night Drive"
+remove:
+  description: 'Examples in the help of m3owsic remove. Lines with a command must stay valid.'
+  value: |-
+    # Stop following a playlist
+    m3owsic remove "Night Drive"
+sync:
+  description: 'Examples in the help of m3owsic sync. Lines with a command must stay valid.'
+  value: |-
+    # Download what is new
+    m3owsic sync
+    # Read the result in a script
+    m3owsic sync --json
+status:
+  description: 'Examples in the help of m3owsic status. Lines with a command must stay valid.'
+  value: |-
+    # Playlists, genres and open problems
+    m3owsic status
+    # Songs that YouTube no longer has
+    m3owsic status --missing
+dupes:
+  description: 'Examples in the help of m3owsic dupes. Lines with a command must stay valid.'
+  value: |-
+    # List songs that may be the same
+    m3owsic dupes
+    # Songs 21 and 137 are the same recording
+    m3owsic dupes resolve 21 137 --same
+dupesResolve:
+  description: 'Examples in the help of m3owsic dupes resolve. Lines with a command must stay valid.'
+  value: |-
+    # Keep one file
+    m3owsic dupes resolve 21 137 --same
+    # Keep both songs
+    m3owsic dupes resolve 21 137 --different
+edit:
+  description: 'Examples in the help of m3owsic edit. Lines with a command must stay valid.'
+  value: |-
+    # Set the genres
+    m3owsic edit "kanro insomnia" --genre "Color Bass" --secondary "Future Bass,Dubstep"
+    # Fix the names, with the number of the song
+    m3owsic edit 57 --artist "Dashel & INDX8" --title "Virtual Arcane"
+    # Add a genre that is not in your list
+    m3owsic edit 57 --genre "Hyperflip" --new-genre
+restore:
+  description: 'Examples in the help of m3owsic restore. Lines with a command must stay valid.'
+  value: |-
+    # Bring a song back from the trash
+    m3owsic restore "kanro insomnia"
+upgrade:
+  description: 'Examples in the help of m3owsic upgrade. Lines with a command must stay valid.'
+  value: |-
+    # Get Premium versions without a question
+    m3owsic upgrade --yes
+sweep:
+  description: 'Examples in the help of m3owsic sweep. Lines with a command must stay valid.'
+  value: |-
+    # Look at a suggestion, then accept exactly that one
+    m3owsic sweep
+    m3owsic sweep --yes
+    # Ask for up to 20 specific genres
+    m3owsic sweep --genres 20 --detail specific
+review:
+  description: 'Examples in the help of m3owsic review. Lines with a command must stay valid.'
+  value: |-
+    # Songs Claude was not sure about, with the closest genres
+    m3owsic review
+play:
+  description: 'Examples in the help of m3owsic play. Lines with a command must stay valid.'
+  value: |-
+    # Play a playlist, shuffled
+    m3owsic play "Night Drive"
+    # Play a genre
+    m3owsic play "genre:Color Bass"
+    # Keep the order
+    m3owsic play "Night Drive" --ordered
+mix:
+  description: 'Examples in the help of m3owsic mix. Lines with a command must stay valid.'
+  value: |-
+    # A mood
+    m3owsic mix "calm evening, no vocals"
+    # An occasion, with fewer songs
+    m3owsic mix "one hour of hard dubstep for the gym" --count 15
+    # Songs like one you name
+    m3owsic mix "like Kanro - Insomnia, but slower"
+    # Keep it as a playlist and do not play it
+    m3owsic mix "happy songs for a road trip" --save "Road Trip" --no-play
+export:
+  description: 'Examples in the help of m3owsic export. Lines with a command must stay valid.'
+  value: |-
+    # See what would be copied
+    m3owsic export car --dry-run
+    # Copy to the target "car" from the config
+    m3owsic export car
+service:
+  description: 'Examples in the help of m3owsic service. Lines with a command must stay valid.'
+  value: |-
+    # See if the background sync is on
+    m3owsic service
+    # Turn it on
+    m3owsic service install
+doctor:
+  description: 'Examples in the help of m3owsic doctor. Lines with a command must stay valid.'
+  value: |-
+    # Check programs, config and access
+    m3owsic doctor
+login:
+  description: 'Examples in the help of m3owsic login. Lines with a command must stay valid.'
+  value: |-
+    # Choose from a list
+    m3owsic login
+    # Name the browser
+    m3owsic login firefox
+rename:
+  description: 'Examples in the help of m3owsic rename. Lines with a command must stay valid.'
+  value: |-
+    # Only the name on this computer changes
+    m3owsic rename "Weeb" "Night Drive"
+volume:
+  description: 'Examples in the help of m3owsic volume. Lines with a command must stay valid.'
+  value: |-
+    # Show the level
+    m3owsic volume
+    # Make all songs equally loud
+    m3owsic volume balanced
+    # Bring the old volume back
+    m3owsic volume off

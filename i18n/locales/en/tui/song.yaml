@@ -1,0 +1,133 @@
+genre:
+  description: 'Label of a song detail.'
+  value: 'Genre'
+mood:
+  description: 'Label of a song detail.'
+  value: 'Mood'
+energy:
+  description: 'Label of a song detail.'
+  value: 'Energy'
+sound:
+  description: 'Label of a song detail, the quality.'
+  value: 'Sound'
+lists:
+  description: 'Label of a song detail, the playlists that hold it.'
+  value: 'In'
+album:
+  description: 'Label of a song detail.'
+  value: 'Album'
+styles:
+  description: 'Label of a song detail, what Claude thinks it is.'
+  value: 'Sounds like'
+noGenre:
+  description: 'Shown in place of a genre.'
+  value: 'no genre yet'
+unsure:
+  description: 'In place of a genre when Claude was not sure.'
+  value: 'not sure'
+quality:
+  description: 'Codec and bitrate of a song.'
+  value: '{codec} {bitrate} kbps'
+  placeholders:
+    bitrate: {type: string}
+    codec: {type: string}
+premium:
+  description: 'After the quality of a song in Premium quality.'
+  value: 'Premium'
+calm:
+  description: 'Mood of a song.'
+  value: 'calm'
+dreamy:
+  description: 'Mood of a song.'
+  value: 'dreamy'
+happy:
+  description: 'Mood of a song.'
+  value: 'happy'
+energetic:
+  description: 'Mood of a song.'
+  value: 'energetic'
+dark:
+  description: 'Mood of a song.'
+  value: 'dark'
+aggressive:
+  description: 'Mood of a song.'
+  value: 'aggressive'
+sad:
+  description: 'Mood of a song.'
+  value: 'sad'
+epic:
+  description: 'Mood of a song.'
+  value: 'epic'
+tempo:
+  description: 'Label of the tempo of a song.'
+  value: 'Tempo'
+bpm:
+  description: 'The tempo of a song.'
+  value: '{tempo} BPM'
+  placeholders:
+    tempo: {type: string}
+no_beat:
+  description: 'The tempo of a song without a steady beat.'
+  value: 'no steady beat'
+vocals:
+  description: 'Label of the vocals of a song.'
+  value: 'Vocals'
+vocals_none:
+  description: 'A song without vocals.'
+  value: 'none'
+vocals_samples:
+  description: 'A song where a voice only appears in short samples.'
+  value: 'samples'
+vocals_sung:
+  description: 'A song with sung or rapped lyrics.'
+  value: 'sung'
+good_for:
+  description: 'Label of the situations that a song suits.'
+  value: 'Good for'
+focus:
+  description: 'A situation that a song suits.'
+  value: 'focus'
+relax:
+  description: 'A situation that a song suits.'
+  value: 'relaxing'
+sleep:
+  description: 'A situation that a song suits.'
+  value: 'sleep'
+party:
+  description: 'A situation that a song suits.'
+  value: 'a party'
+workout:
+  description: 'A situation that a song suits.'
+  value: 'a workout'
+gaming:
+  description: 'A situation that a song suits.'
+  value: 'gaming'
+driving:
+  description: 'A situation that a song suits.'
+  value: 'driving'
+kind:
+  description: 'Label, what a recording is.'
+  value: 'Type'
+kindSong:
+  description: 'Kind of a recording.'
+  value: 'song'
+kindMix:
+  description: 'Kind of a recording, several songs in a row.'
+  value: 'mix'
+kindAlbum:
+  description: 'Kind of a recording.'
+  value: 'whole album'
+kindSound:
+  description: 'Kind of a recording.'
+  value: 'noise or ambience'
+kindTalk:
+  description: 'Kind of a recording.'
+  value: 'talk'
+volume:
+  description: 'Label of the change of volume of a song.'
+  value: 'Volume'
+gain:
+  description: 'How much players change the volume of a song.'
+  value: '{gain} dB'
+  placeholders:
+    gain: {type: string}

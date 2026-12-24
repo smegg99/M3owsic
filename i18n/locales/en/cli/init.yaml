@@ -1,0 +1,34 @@
+short:
+  description: 'Description of m3owsic init.'
+  value: 'Create the config file'
+libraryFlag:
+  description: 'Help for --library.'
+  value: 'folder for the music'
+yesFlag:
+  description: 'Help for --yes of init.'
+  value: 'use the defaults without asking'
+askLibrary:
+  description: 'Question for the music folder.'
+  value: 'Folder for the music'
+exists:
+  description: 'Error when the config file is already there.'
+  value: 'the config already exists: {path}'
+  placeholders:
+    path: {type: string}
+done:
+  description: 'After the config was written.'
+  value: 'Created {path}'
+  placeholders:
+    path: {type: string}
+next:
+  description: 'What to do after init.'
+  value: 'Now add a playlist: m3owsic add <link>'
+cookiesFlag:
+  description: 'Help for --cookies.'
+  value: 'cookies.txt of a YouTube Premium account'
+browserFlag:
+  description: 'Help for --browser.'
+  value: 'browser that is signed in to YouTube Premium, such as firefox'
+askPremium:
+  description: 'Question, answered with yes or no.'
+  value: 'Are you signed in to YouTube Premium in a browser on this computer?'

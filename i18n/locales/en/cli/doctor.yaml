@@ -1,0 +1,23 @@
+short:
+  description: 'Description of m3owsic doctor.'
+  value: 'Check that everything m3owsic needs works'
+long:
+  description: 'Longer help of m3owsic doctor.'
+  value: 'Checks the programs, the config, the library folder, access to Claude, the timer and notifications. Claude, the timer and notifications are optional, so they only cause warnings.'
+failed:
+  description: 'Error when a required check failed.'
+  value: 'something m3owsic needs does not work'
+noAlerts:
+  description: 'Warning without notify-send.'
+  value: 'not found, so there are no desktop notifications'
+newLibrary:
+  description: 'The library folder does not exist yet.'
+  value: '{path}, the first sync creates it'
+  placeholders:
+    path: {type: string}
+timerOff:
+  description: 'Warning without a timer.'
+  value: 'off, turn it on with m3owsic service install'
+timerOutdated:
+  description: 'Warning when the settings of the timer changed.'
+  value: 'uses old settings, run m3owsic service install again'

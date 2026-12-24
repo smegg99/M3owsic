@@ -1,0 +1,72 @@
+short:
+  description: 'Description of m3owsic sync.'
+  value: 'Download new songs and update the playlist files'
+long:
+  description: 'Longer help of m3owsic sync.'
+  value: 'Reads every tracked playlist, downloads songs that are not in the library yet, moves songs you removed to the trash, and rewrites the playlist files.'
+acceptRemovalsFlag:
+  description: 'Help for --accept-removals.'
+  value: 'allow a playlist to lose more than half of its songs'
+acceptMissingFlag:
+  description: 'Help for --accept-missing.'
+  value: 'treat all missing files as songs you do not want'
+reading:
+  description: 'Step while playlists are read.'
+  value: 'Reading playlists'
+downloading:
+  description: 'Step while songs are downloaded.'
+  value: 'Downloading songs'
+added:
+  description: 'Count of downloaded songs.'
+  value: 'New songs: {count}'
+  placeholders:
+    count: {type: string}
+duplicates:
+  description: 'Count of skipped duplicates.'
+  value: 'Duplicates skipped: {count}'
+  placeholders:
+    count: {type: string}
+trashed:
+  description: 'Count of songs moved to the trash.'
+  value: 'Moved to the trash: {count}'
+  placeholders:
+    count: {type: string}
+restored:
+  description: 'Count of songs taken back from the trash.'
+  value: 'Back from the trash: {count}'
+  placeholders:
+    count: {type: string}
+unwanted:
+  description: 'Count of songs whose files the user deleted.'
+  value: 'Deleted by you, will not be downloaded again: {count}'
+  placeholders:
+    count: {type: string}
+nothing:
+  description: 'When nothing changed.'
+  value: 'Everything is up to date'
+incomplete:
+  description: 'Error after a sync that could not finish.'
+  value: 'the sync did not finish, see above'
+busy:
+  description: 'Error when another m3owsic is changing the library.'
+  value: 'another m3owsic is working on the library, try again later'
+libraryMissing:
+  description: 'Error when many files are gone.'
+  value: 'the library folder or many of its files are missing. Is the drive connected? See m3owsic sync'
+backgroundFlag:
+  description: 'Help for --background.'
+  value: 'what the timer uses: show notifications, and skip when another m3owsic is working'
+upgraded:
+  description: 'Count of songs in better quality.'
+  value: 'Replaced with better quality: {count}'
+  placeholders:
+    count: {type: string}
+saving:
+  description: 'Label of the counted step that writes tags into songs.'
+  value: 'Saving songs'
+measuring:
+  description: 'Label of the counted step that measures the tempo of songs.'
+  value: 'Measuring tempo'
+asking:
+  description: 'Label of the counted step that asks Claude about songs.'
+  value: 'Asking Claude about songs'

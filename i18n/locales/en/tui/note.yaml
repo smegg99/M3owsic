@@ -1,0 +1,151 @@
+syncing:
+  description: 'Running work.'
+  value: 'Syncing'
+suggesting:
+  description: 'Running work.'
+  value: 'Claude reads your titles'
+mixing:
+  description: 'Running work. The description is what the person asked for.'
+  value: 'Claude picks songs: {description}'
+  placeholders:
+    description: {type: string}
+exporting:
+  description: 'Running work. The name is an export target.'
+  value: 'Copying to {name}'
+  placeholders:
+    name: {type: string}
+accepting:
+  description: 'Running work.'
+  value: 'Saving genres'
+rechecking:
+  description: 'Running work, while a better model checks songs. The name is a genre, a playlist or a group such as all songs.'
+  value: 'Checking genres: {name}'
+  placeholders:
+    name: {type: string}
+adding:
+  description: 'Running work.'
+  value: 'Reading the playlist'
+syncDone:
+  description: 'After a sync without changes.'
+  value: 'Everything is up to date'
+genreSaved:
+  description: 'After a genre was set.'
+  value: '{song}: {genres}'
+  placeholders:
+    genres: {type: string}
+    song: {type: string}
+genresSaved:
+  description: 'After genres were set for several songs.'
+  value: '{count} songs: {genres}'
+  placeholders:
+    count: {type: string}
+    genres: {type: string}
+listSaved:
+  description: 'After the genre list was saved.'
+  value: 'Genres saved'
+rechecked:
+  description: 'After a better model checked songs.'
+  value: 'Checked songs: {count}, another genre: {moved}'
+  placeholders:
+    count: {type: string}
+    moved: {type: string}
+noGenres:
+  description: 'When there is no list of genres yet.'
+  value: 'There are no genres yet. Press n in the tab Genres first'
+allChosen:
+  description: 'When every song has a genre from the user.'
+  value: 'You chose the genres of these songs yourself, so they stay'
+namesSaved:
+  description: 'After names were changed.'
+  value: 'Saved as {song}'
+  placeholders:
+    song: {type: string}
+playing:
+  description: 'After a player was opened.'
+  value: 'Playing {name}, {count} songs'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+mixSaved:
+  description: 'After a mix was saved.'
+  value: '{name} is in your lists now'
+  placeholders:
+    name: {type: string}
+added:
+  description: 'After a playlist was added.'
+  value: '{name} added, {count} songs are downloading'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+removed:
+  description: 'After a list was removed.'
+  value: '{name} removed'
+  placeholders:
+    name: {type: string}
+removedSongs:
+  description: 'After a list was removed together with its songs.'
+  value: '{name} removed, together with {count} songs'
+  placeholders:
+    count: {type: string}
+    name: {type: string}
+restored:
+  description: 'After a song came back.'
+  value: '{song} is back'
+  placeholders:
+    song: {type: string}
+exported:
+  description: 'After an export.'
+  value: '{name} is ready, {count} new files, {left} did not fit'
+  placeholders:
+    count: {type: string}
+    left: {type: string}
+    name: {type: string}
+busy:
+  description: 'When work is already running.'
+  value: 'Please wait, {task} is still running'
+  placeholders:
+    task: {type: string}
+stopped:
+  description: 'After work was cancelled.'
+  value: 'Stopped'
+failed:
+  description: 'Part of the result of a sync.'
+  value: '{count} failed, see To do'
+  placeholders:
+    count: {type: string}
+signingIn:
+  description: 'Running work.'
+  value: 'Checking YouTube Premium'
+signedIn:
+  description: 'After a browser was chosen.'
+  value: 'YouTube Premium works with {browser}'
+  placeholders:
+    browser: {type: string}
+kindSaved:
+  description: 'After the type of a recording was set.'
+  value: 'Saved as {kind}: {song}'
+  placeholders:
+    kind: {type: string}
+    song: {type: string}
+discarded:
+  description: 'After songs were removed.'
+  value: 'Removed: {song}'
+  placeholders:
+    song: {type: string}
+renamed:
+  description: 'After a playlist or a mix got another name.'
+  value: '{old} is now called {name}'
+  placeholders:
+    name: {type: string}
+    old: {type: string}
+otherSync:
+  description: 'Running work, while the background sync or another window works.'
+  value: 'Waiting for another sync'
+settingVolume:
+  description: 'While the volume of songs changes.'
+  value: 'Setting volume'
+volumeSet:
+  description: 'After the volume of songs changed.'
+  value: 'Volume changed for {count} songs'
+  placeholders:
+    count: {type: string}
