@@ -35,6 +35,21 @@ build:
     mkdir -p bin
     CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o bin/{{app_name}} ./cmd/m3owsic
 
+# Pack the checked Linux binary into release/VERSION.
+release: check
+    #!/usr/bin/env bash
+    set -euo pipefail
+    version="$(cat VERSION)"
+    out="release/${version}"
+    archive="{{app_name}}-${version}-linux-amd64.tar.gz"
+    rm -rf "$out"
+    mkdir -p "$out"
+    CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -ldflags="-s -w" -o "$out/{{app_name}}" ./cmd/m3owsic
+    tar -C "$out" --owner=0 --group=0 -czf "$out/$archive" {{app_name}} -C "{{justfile_directory()}}" LICENSE
+    rm "$out/{{app_name}}"
+    (cd "$out" && sha256sum "$archive" > SHA256SUMS)
+    echo "$out"
+
 # Install the binary for the current user.
 install: build
     install -Dm 0755 bin/{{app_name}} "$HOME/.local/bin/{{app_name}}"
@@ -72,4 +87,4 @@ check-version:
 
 # Remove generated output.
 clean:
-    rm -rf bin
+    rm -rf bin release
